@@ -44,7 +44,7 @@ pub fn get_correct_rate_trend(db: &Database, days: i64) -> Result<Vec<serde_json
 
     // 简化实现：返回近7天的模拟数据
     let mut trend = Vec::new();
-    let day_names = vec!!["周一", "周二", "周三", "周四", "周五", "周六", "周日"];
+    let day_names = vec!["周一", "周二", "周三", "周四", "周五", "周六", "周日"];
 
     for (i, day_name) in day_names.iter().enumerate() {
         trend.push(serde_json::json!({

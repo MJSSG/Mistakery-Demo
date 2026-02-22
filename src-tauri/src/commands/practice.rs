@@ -219,7 +219,8 @@ pub fn submit_practice(db: &Database, data: serde_json::Value) -> Result<i64, St
 
     let exam_id = data.get("exam_id").and_then(|v| v.as_i64()).unwrap_or(0);
     let time_spent = data.get("time_spent").and_then(|v| v.as_i64()).unwrap_or(0);
-    let answers = data.get("answers").and_then(|v| v.as_object()).ok_or(&serde_json::Map::new());
+    let empty_answers = serde_json::Map::new();
+    let answers = data.get("answers").and_then(|v| v.as_object()).unwrap_or(&empty_answers);
 
     // 创建练习记录
     let record_id = conn.execute(
@@ -228,33 +229,37 @@ pub fn submit_practice(db: &Database, data: serde_json::Value) -> Result<i64, St
     ).map_err(|e| e.to_string())?;
 
     // 保存答题记录并更新掌握程度
-    for (mistake_id_str, user_answer) in answers.iter() {
-        if let (Ok(mistake_id), Some(user_answer)) = (
-            mistake_id_str.parse::<i64>(),
-            user_answer.as_str()
-        ) {
-            // 获取正确答案
-            let correct_answer: String = conn.query_row(
-                "SELECT q.answer FROM mistakes m JOIN questions q ON m.question_id = q.id WHERE m.id = ?",
-                params![mistake_id],
-                |row| row.get(0),
-            ).unwrap_or_default();
+    for (mistake_id_str, user_answer_value) in answers.iter() {
+        let mistake_id = match mistake_id_str.parse::<i64>() {
+            Ok(id) => id,
+            Err(_) => continue,
+        };
+        let user_answer = match user_answer_value.as_str() {
+            Some(ans) => ans,
+            None => continue,
+        };
 
-            let is_correct = if user_answer == correct_answer { 1 } else { 0 };
+        // 获取正确答案
+        let correct_answer: String = conn.query_row(
+            "SELECT q.answer FROM mistakes m JOIN questions q ON m.question_id = q.id WHERE m.id = ?",
+            params![mistake_id],
+            |row| row.get(0),
+        ).unwrap_or_default();
 
-            // 保存答题记录
-            conn.execute(
-                "INSERT INTO practice_records (session_id, mistake_id, user_answer, is_correct, created_at) VALUES (?1, ?2, ?3, ?4, datetime('now'))",
-                params![exam_id, mistake_id, user_answer, is_correct],
-            ).map_err(|e| e.to_string())?;
+        let is_correct = if user_answer == correct_answer { 1 } else { 0 };
 
-            // 更新掌握程度
-            let new_level = if is_correct == 1 { 2 } else { 0 };
-            conn.execute(
-                "UPDATE mistakes SET mastery_level = ?1, review_count = review_count + 1 WHERE id = ?2",
-                params![new_level, mistake_id],
-            ).map_err(|e| e.to_string())?;
-        }
+        // 保存答题记录
+        conn.execute(
+            "INSERT INTO practice_records (session_id, mistake_id, user_answer, is_correct, created_at) VALUES (?1, ?2, ?3, ?4, datetime('now'))",
+            params![exam_id, mistake_id, user_answer, is_correct],
+        ).map_err(|e| e.to_string())?;
+
+        // 更新掌握程度
+        let new_level = if is_correct == 1 { 2 } else { 0 };
+        conn.execute(
+            "UPDATE mistakes SET mastery_level = ?1, review_count = review_count + 1 WHERE id = ?2",
+            params![new_level, mistake_id],
+        ).map_err(|e| e.to_string())?;
     }
 
     Ok(record_id as i64)
