@@ -6,3 +6,11 @@ src-tauri/target/
 *.db
 *.db-shm
 *.db-wal
+
+# Temporary conversation and log files
+conversation-*.txt
+*-local-command-*.txt
+*-hello.txt
+
+# Icon in root directory (use src-tauri/icons/ instead)
+/icon.ico
