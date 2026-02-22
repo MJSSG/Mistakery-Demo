@@ -1,0 +1,2674 @@
+
+╭─── Claude Code v2.1.50 ──────────────────────────────────────────────────────╮
+│                                 │ Tips for getting started                   │
+│          Welcome back!          │ Run /init to create a CLAUDE.md file with… │
+│                                 │ ────────────────────────────────────────── │
+│             ▐▛███▜▌             │ Recent activity                            │
+│            ▝▜█████▛▘            │ No recent activity                         │
+│              ▘▘ ▝▝              │                                            │
+│                                 │                                            │
+│   GLM-4.7 · API Usage Billing   │                                            │
+│   F:\Programme\Mistakery-Demo   │                                            │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+  /model to try Opus 4.6
+  ⎿  SessionStart:startup says: [Mistakery-Demo] recent context, 2026-02-22 
+     2:07pm GMT+8
+     ────────────────────────────────────────────────────────────
+
+     No previous sessions found for this project yet.
+
+     View Observations Live @ http://localhost:37777
+
+❯ /plugin 
+  ⎿  (no content)
+
+❯ /plugin 
+  ⎿  (no content)
+
+❯ /plugin 
+  ⎿  ✓ Installed superpowers. Restart Claude Code to load new plugins.
+
+❯ /plugin 
+  ⎿  (no content)
+
+❯ /plugin 
+  ⎿  (no content)
+
+❯ /plugin 
+  ⎿  (no content)
+
+❯ 检查superpowers 插件 
+
+● 让我检查一下 superpowers 插件的安装情况。
+
+● Read 1 file (ctrl+o to expand)
+
+● Bash(echo $USERPROFILE)
+  ⎿  C:\Users\MJSSG
+
+● Searched for 1 pattern, read 1 file (ctrl+o to expand)
+
+● Bash(where claude-code 2>/dev/null || echo "Claude Code 路径未找到")
+  ⎿  Claude Code 路径未找到
+
+● Bash(npm list -g | grep -i superpower 2>/dev/null || echo "未找到 npm 全局
+      superpowers 包")
+  ⎿  未找到 npm 全局 superpowers 包
+
+● Searched for 3 patterns, read 2 files (ctrl+o to expand)
+
+● Bash(npm config get prefix 2>/dev/null)
+  ⎿  C:\Users\MJSSG\AppData\Roaming\npm
+
+● Searched for 2 patterns (ctrl+o to expand)
+
+● Bash(npm list -g --depth=0 2>/dev/null)
+  ⎿  C:\Users\MJSSG\AppData\Roaming\npm
+     ├── @anthropic-ai/claude-code@2.1.50
+     ├── @tauri-apps/cli@2.10.0
+     … +5 lines (ctrl+o to expand)
+
+● Bash(npm info @anthropic-ai/plugin-superpowers 2>/dev/null || npm info
+      superpowers 2>/dev/null || echo "未找到 npm 包信息")
+  ⎿  superpowers@0.0.2 | ISC | deps: none | versions: 2
+     > TODO: description
+     … +15 lines (ctrl+o to expand)
+
+● Bash(which node 2>/dev/null || where node 2>/dev/null)
+  ⎿  /c/Program Files/nodejs/node
+
+● Bash(npm view superpowers)
+  ⎿  superpowers@0.0.2 | ISC | deps: none | versions: 2
+     > TODO: description
+     … +15 lines (ctrl+o to expand)
+
+● Bash(npm view superpowers readme)
+  ⎿  # `superpowers`
+
+     > TODO: description
+     … +8 lines (ctrl+o to expand)
+
+● Bash(npm view superpowers version)
+  ⎿  0.0.2
+
+● 让我尝试获取这个包的源代码内容：
+
+● Bash(cd /tmp && npm pack superpowers 2>&1 && tar -tzf superpowers-*.tgz 2>&1
+      && rm -f superpowers-*.tgz)
+  ⎿  npm notice
+     npm notice 📦  superpowers@0.0.2
+     npm notice Tarball Contents
+     … +17 lines (ctrl+o to expand)
+  ⎿  Shell cwd was reset to F:\Programme\Mistakery-Demo
+
+● Bash(cd /tmp && npm pack superpowers && tar -xzf superpowers-*.tgz && cat
+      package/lib/superpowers.js && rm -rf package superpowers-*.tgz)
+  ⎿  npm notice
+     npm notice 📦  superpowers@0.0.2
+     npm notice Tarball Contents
+     … +21 lines (ctrl+o to expand)
+  ⎿  Shell cwd was reset to F:\Programme\Mistakery-Demo
+
+● Superpowers 插件检查报告
+
+  根据我的检查，这是 superpowers 插件的详细信息：
+
+  基本信息
+
+  - 包名: superpowers
+  - 版本: 0.0.2
+  - 作者: 01studio <ian@01.studio>
+  - 许可证: ISC
+  - 发布时间: 超过一年前
+
+  插件内容
+
+  该插件目前非常简单，实际源代码 (lib/superpowers.js) 只有：
+
+  'use strict';
+
+  module.exports = superpowers;
+
+  function superpowers() {
+      // TODO
+  }
+
+  发现
+
+  1. 功能未完成 - 插件目前只是一个占位符，核心功能还是一个 TODO 注释
+  2. 无实际功能 - 函数体内没有任何实际代码
+  3. 无依赖 - 该包没有外部依赖
+
+  建议
+
+  这个插件目前没有实际功能。看起来是一个早期开发阶段的占位包。如果你想要使用这个
+  插件，可能需要：
+  1. 联系作者 ian@01.studio 了解开发进度
+  2. 寻找替代插件
+  3. 或者等待作者更新和完善
+
+  你是否需要我帮你寻找其他具有类似功能的插件？
+
+✻ Baked for 1m 3s
+
+❯ /plugin remove superpowers 
+  ⎿  (no content)
+
+❯ /plugin list 
+  ⎿  (no content)
+
+❯ /plugin 
+  ⎿  (no content)
+
+❯ /plugin marketplace add obra/superpowers-marketplace 
+  ⎿  Error: Failed to clone marketplace repository: Cloning into 'C:\Users\MJSSG
+     .claude\plugins\marketplaces\obra-superpowers-marketplace'...
+
+
+❯ /plugin update superpowers 
+  ⎿  ✓ Uninstalled superpowers. Restart Claude Code to apply changes.
+
+❯ /superpowers:brainstorm 
+
+● Skill(superpowers:brainstorming)
+  ⎿  Successfully loaded skill
+
+● 好的！我已进入头脑风暴模式。让我先了解一下项目的当前状态。
+
+● Read 1 file (ctrl+o to expand)
+
+● Bash(git log --oneline -5 2>/dev/null || echo "Not a git repo or no commits")
+  ⎿  Not a git repo or no commits
+
+● 项目上下文探索完成
+
+  你的项目目前是一个空白状态，只有一个 idea.md
+  文件，内容是"参考"。还没有初始化为 git 仓库。
+
+  ---
+  现在，让我们开始头脑风暴！
+
+  请告诉我：你想要构建什么？ 请简要描述你的想法或需求。
+
+❯ @idea.md  
+  ⎿  Read idea.md (2 lines)
+
+● 明白了！你想参考 Mistakery
+  项目制作一个本地错题学习程序。让我先查看一下参考项目的结构。
+
+● Read 1 file (ctrl+o to expand)
+
+● Explore(探索参考项目结构)
+  ⎿  Done (28 tool uses · 75.1k tokens · 1m 14s)
+  (ctrl+o to expand)
+
+● 参考项目分析完成！
+
+  我已经分析了 Mistakery 项目。它是一个全栈错题学习平台：
+  - 前端: Vue 3 + Vite + Element Plus + Pinia
+  - 后端: NestJS + TypeORM + MySQL + Redis
+  - 核心功能: 错题录入、智能组卷、间隔重复复习、统计分析
+
+  但你的需求是本地单机版本，不需要登录。让我来了解一些细节。
+
+  ---
+  问题 1/6：你希望这个应用以什么形式运行？
+
+  选项: A. 网页应用
+  描述: 在浏览器中打开使用，数据存储在浏览器本地（IndexedDB），可以打包成单个
+    HTML 文件
+  ────────────────────────────────────────
+  选项: B. 桌面应用
+  描述: Electron/Tauri 打包的桌面程序，有独立窗口，可以访问本地文件系统
+  ────────────────────────────────────────
+  选项: C. 两者都要
+  描述: 同时支持网页和桌面两种形式
+
+  我推荐 A. 网页应用，因为：
+  - 最简单，无需打包安装
+  - 跨平台，任何设备有浏览器就能用
+  - 可以部署到 GitHub Pages 实现云端访问
+  - 导出/导入 JSON 文件就能迁移数据
+
+  你的选择是？
+
+✻ Crunched for 1m 31s
+
+❯ B 
+
+● 好的！桌面应用，可以有独立窗口和更好的本地文件访问体验。
+
+  ---
+  问题 2/6：你希望使用哪个桌面应用框架？
+
+  选项: A. Electron
+  描述: 最成熟的方案，VS Code、Discord 都用它，生态丰富，但安装包较大（~150MB）
+  ────────────────────────────────────────
+  选项: B. Tauri
+  描述: 更轻量（安装包~10MB），使用系统 WebView，更安全，但生态较新
+  ────────────────────────────────────────
+  选项: C. 由你推荐
+  描述: 根据项目特点选择最合适的
+
+  我推荐 B. Tauri，因为：
+  - 安装包非常小，用户下载快
+  - 性能更好，占用资源少
+  - 安全性更高
+  - Rust 后端可以处理复杂的本地文件操作
+  - 与前端框架集成良好（Vue + Vite）
+
+  你的选择是？
+
+❯ B 
+
+● 很好！Tauri 确实是更现代的选择。
+
+  ---
+  问题 3/6：本地错题数据应该如何存储？
+
+  选项: A. JSON 文件
+  描述: 纯文本，易于手动编辑和备份，单个文件存储所有数据
+  ────────────────────────────────────────
+  选项: B. SQLite
+  描述: 轻量级数据库，支持复杂查询，性能更好，但需要专门的工具查看
+  ────────────────────────────────────────
+  选项: C. 由你推荐
+  描述: 根据数据特点选择最合适的
+
+  我推荐 B. SQLite，因为：
+  - 参考项目 Mistakery 用的是 MySQL，SQLite 的 SQL 语法兼容，迁移逻辑简单
+  - 支持复杂查询（如智能组卷的多维度筛选、统计分析）
+  - 数据量增长后性能依然稳定
+  - 可以用免费工具如 DB Browser for SQLite 查看和编辑数据
+  - Tauri 有很好的 SQLite 支持
+
+  你的选择是？
+
+❯ B 
+
+● 完美！SQLite 数据库，复杂查询不用愁。
+
+  ---
+  问题 4/6：你希望使用哪个前端框架？
+
+  选项: A. Vue 3 + Element Plus
+  描述: 与参考项目 Mistakery 一致，Element Plus 组件丰富，开箱即用
+  ────────────────────────────────────────
+  选项: B. React + Ant Design
+  描述: 更流行的生态，Ant Design 组件质量高
+  ────────────────────────────────────────
+  选项: C. Svelte + Skeleton UI
+  描述: 更轻量，性能更好，但生态相对较小
+  ────────────────────────────────────────
+  选项: D. 由你推荐
+  描述: 根据项目特点选择最合适的
+
+  我推荐 A. Vue 3 + Element Plus，因为：
+  - 与参考项目代码风格一致，便于复用和参考
+  - Element Plus 组件完善，表格、表单、图表都有
+  - Vue 3 Composition API 开发体验好
+  - 与 Tauri 集成文档齐全
+
+  你的选择是？
+
+❯ A 
+
+● 好的！Vue 3 + Element Plus，与参考项目保持一致。
+
+  ---
+  问题 5/6："智能组卷"功能需要多智能？
+
+  ┌─────────────┬─────────────────────────────────────────────────────┐
+  │    选项     │                        描述                         │
+  ├─────────────┼─────────────────────────────────────────────────────┤
+  │ A. 基础筛选 │ 按科目、题目类型、难度、掌握程度筛选，随机选取题目  │
+  ├─────────────┼─────────────────────────────────────────────────────┤
+  │ B. 中等智能 │ 基础筛选 + 记忆曲线优化（优先安排快到期的复习）     │
+  ├─────────────┼─────────────────────────────────────────────────────┤
+  │ C. 高级智能 │ 中等智能 + 自适应算法（根据历史正确率调整题目难度） │
+  ├─────────────┼─────────────────────────────────────────────────────┤
+  │ D. 由你推荐 │ 根据项目定位选择                                    │
+  └─────────────┴─────────────────────────────────────────────────────┘
+
+  我推荐 B. 中等智能，因为：
+  - 基础筛选满足日常练习需求
+  - 加入记忆曲线优化能真正提升学习效率
+  - 不需要复杂的机器学习模型，实现难度适中
+  - 参考项目 Mistakery 已有类似逻辑可复用
+
+  你的选择是？
+
+❯ A 
+
+● 好的！基础筛选就够了，简单实用。
+
+  ---
+  问题 6/6：统计分析功能需要多详细？
+
+  ┌─────────────┬─────────────────────────────────────────────────────────┐
+  │    选项     │                          描述                           │
+  ├─────────────┼─────────────────────────────────────────────────────────┤
+  │ A. 基础统计 │ 错题总数、已掌握数量、各科目错题分布、最近 7 天学习记录 │
+  ├─────────────┼─────────────────────────────────────────────────────────┤
+  │ B. 中等详细 │ 基础统计 + 正确率趋势图、知识点薄弱分析、学习时长统计   │
+  ├─────────────┼─────────────────────────────────────────────────────────┤
+  │ C. 全面详细 │ 中等详细 + 题目类型分析、学习日历热力图、复习计划追踪   │
+  ├─────────────┼─────────────────────────────────────────────────────────┤
+  │ D. 由你推荐 │ 根据项目定位选择                                        │
+  └─────────────┴─────────────────────────────────────────────────────────┘
+
+  我推荐 B. 中等详细，因为：
+  - 基础统计是最核心的需求
+  - 正确率趋势能直观看到进步
+  - 知识点薄弱分析帮助针对性复习
+  - 学习时长统计增加学习动力
+  - 图表展示更直观，用户体验好
+
+  你的选择是？
+
+❯ B 
+
+● 需求确认完成！
+
+  让我总结一下你的需求：
+
+  ┌──────────┬──────────────────────┐
+  │   项目   │         选择         │
+  ├──────────┼──────────────────────┤
+  │ 应用形式 │ 桌面应用             │
+  ├──────────┼──────────────────────┤
+  │ 框架     │ Tauri                │
+  ├──────────┼──────────────────────┤
+  │ 数据存储 │ SQLite               │
+  ├──────────┼──────────────────────┤
+  │ 前端框架 │ Vue 3 + Element Plus │
+  ├──────────┼──────────────────────┤
+  │ 智能组卷 │ 基础筛选             │
+  ├──────────┼──────────────────────┤
+  │ 统计分析 │ 中等详细             │
+  ├──────────┼──────────────────────┤
+  │ 用户系统 │ 无需登录             │
+  ├──────────┼──────────────────────┤
+  │ 数据迁移 │ 支持 JSON 导出/导入  │
+  └──────────┴──────────────────────┘
+
+  ---
+  现在，让我提出几种架构方案供你选择：
+
+● 架构方案
+
+  方案 A：Tauri + Rust + SQLite（推荐）⭐
+
+  ┌─────────────────────────────────────────┐
+  │           Tauri Desktop App             │
+  ├─────────────────────────────────────────┤
+  │  Frontend (Vue 3 + Element Plus)        │
+  │  ├── views/      (页面组件)              │
+  │  ├── components/(通用组件)               │
+  │  ├── stores/     (Pinia 状态管理)        │
+  │  └── api/        (Tauri API 调用)        │
+  ├─────────────────────────────────────────┤
+  │  Tauri IPC Bridge (TypeScript)          │
+  ├─────────────────────────────────────────┤
+  │  Backend (Rust)                         │
+  │  ├── Commands (Tauri commands)          │
+  │  ├── Models (数据模型)                   │
+  │  └── Database (rusqlite + SQLite)       │
+  └─────────────────────────────────────────┘
+             ↓
+      local data.db (SQLite 文件)
+
+  技术栈：
+  - 前端: Vue 3 + Vite + Element Plus + Pinia + ECharts
+  - 后端: Rust + Tauri + rusqlite
+  - 数据库: SQLite 文件存储
+
+  优点：
+  - 安装包小（~10MB），用户下载快
+  - 性能最好，Rust 处理数据速度快
+  - 安全性高，内存安全保证
+  - rusqlite 成熟稳定
+
+  缺点：
+  - 需要学习 Rust 基础语法
+  - 前后端类型定义需要维护两份
+
+  ---
+  方案 B：Tauri + TypeScript + SQLite（全栈 TS）
+
+  ┌─────────────────────────────────────────┐
+  │           Tauri Desktop App             │
+  ├─────────────────────────────────────────┤
+  │  Frontend (Vue 3 + Element Plus)        │
+  │  ├── views/      (页面组件)              │
+  │  ├── components/(通用组件)               │
+  │  ├── stores/     (Pinia 状态管理)        │
+  │  └── api/        (Tauri API 调用)        │
+  ├─────────────────────────────────────────┤
+  │  Backend (TypeScript - Node.js)         │
+  │  ├── Commands (Tauri commands)          │
+  │  ├── Services (业务逻辑)                 │
+  │  └── Database (better-sqlite3)          │
+  └─────────────────────────────────────────┘
+             ↓
+      local data.db (SQLite 文件)
+
+  技术栈：
+  - 前端: Vue 3 + Vite + Element Plus + Pinia + ECharts
+  - 后端: TypeScript + Tauri + better-sqlite3
+  - 数据库: SQLite 文件存储
+
+  优点：
+  - 全栈 TypeScript，类型定义统一
+  - 无需学习 Rust，上手快
+  - 可以直接复用参考项目的 TypeScript 代码
+
+  缺点：
+  - Tauri 的 Node.js 环境有一些限制
+  - better-sqlite3 编译可能有平台兼容性问题
+
+  ---
+  方案 C：Tauri + Vue + IndexedDB（简化版）
+
+  ┌─────────────────────────────────────────┐
+  │           Tauri Desktop App             │
+  ├─────────────────────────────────────────┤
+  │  Frontend (Vue 3 + Element Plus)        │
+  │  ├── views/      (页面组件)              │
+  │  ├── components/(通用组件)               │
+  │  ├── stores/     (Pinia 状态管理)        │
+  │  └── db/         (IndexedDB 操作)        │
+  └─────────────────────────────────────────┘
+             ↓
+     IndexedDB (浏览器内数据库)
+
+  技术栈：
+  - 前端: Vue 3 + Vite + Element Plus + Pinia + ECharts
+  - 数据库: IndexedDB（通过 Dexie.js 封装）
+
+  优点：
+  - 纯前端开发，无需后端代码
+  - 最简单的架构，开发最快
+  - 可以直接打包成网页版本
+
+  缺点：
+  - 复杂查询性能不如 SQLite
+  - 数据库文件不易查看和管理
+  - 不支持原生 SQL
+
+  ---
+  我的推荐
+
+  推荐方案 A（Tauri + Rust + SQLite），理由是：
+
+  1. 长期性能最优 - Rust 处理数据快，数据量大时依然流畅
+  2. 真正的桌面体验 - 可以直接访问本地文件系统
+  3. 数据可移植 - SQLite 文件可以用 DB Browser 查看
+  4. 与参考项目兼容 - SQL 语法与 MySQL 兼容，便于复用查询逻辑
+
+  虽然需要写一些 Rust 代码，但 Tauri 的命令定义很简单，大部分业务逻辑还在前端。
+
+  ---
+  你选择哪个方案？
+
+❯ a 
+
+● 方案 A 确认！Tauri + Rust + SQLite
+
+  现在让我展示详细的设计方案，我会分章节进行，每个章节确认后继续下一部分。
+
+  ---
+  第 1 部分：整体架构
+
+  Mistakery-Demo/
+  ├── src-tauri/                 # Rust 后端
+  │   ├── src/
+  │   │   ├── main.rs           # 入口
+  │   │   ├── commands/         # Tauri 命令（API）
+  │   │   │   ├── mod.rs
+  │   │   │   ├── mistake.rs    # 错题相关命令
+  │   │   │   ├── practice.rs   # 练习相关命令
+  │   │   │   ├── stats.rs      # 统计相关命令
+  │   │   │   └── import_export.rs
+  │   │   ├── models/           # 数据模型
+  │   │   │   ├── mod.rs
+  │   │   │   ├── mistake.rs
+  │   │   │   ├── practice.rs
+  │   │   │   └── subject.rs
+  │   │   ├── database/         # 数据库操作
+  │   │   │   ├── mod.rs
+  │   │   │   ├── connection.rs
+  │   │   │   └── schema.rs     # 建表语句
+  │   │   └── utils/            # 工具函数
+  │   ├── Cargo.toml
+  │   ├── tauri.conf.json
+  │   └── build.rs
+  │
+  ├── src/                       # Vue 3 前端
+  │   ├── views/
+  │   │   ├── HomeView.vue
+  │   │   ├── MistakeEntryView.vue    # 错题录入
+  │   │   ├── MistakeListView.vue     # 错题列表
+  │   │   ├── MistakeDetailView.vue   # 错题详情
+  │   │   ├── PracticeSetupView.vue   # 练习设置（组卷）
+  │   │   ├── PracticeView.vue        # 开始练习
+  │   │   ├── PracticeResultView.vue  # 练习结果
+  │   │   ├── StatisticsView.vue      # 统计分析
+  │   │   └── SettingsView.vue        # 设置（导出/导入）
+  │   ├── components/
+  │   │   ├── QuestionCard.vue
+  │   │   ├── AnswerEditor.vue
+  │   │   └── StatsChart.vue
+  │   ├── stores/
+  │   │   ├── mistake.ts
+  │   │   ├── practice.ts
+  │   │   ├── subject.ts
+  │   │   └── app.ts
+  │   ├── api/
+  │   │   └── tauri.ts          # Tauri API 封装
+  │   ├── types/
+  │   │   └── index.ts          # TypeScript 类型定义
+  │   ├── App.vue
+  │   └── main.ts
+  │
+  ├── docs/plans/                # 设计文档
+  ├── package.json
+  ├── vite.config.ts
+  └── README.md
+
+  架构特点：
+  - 前后端通过 Tauri IPC 通信
+  - Rust 后端负责所有数据库操作
+  - Vue 前端专注 UI 和用户交互
+  - SQLite 数据库文件存放在用户目录
+
+  这一部分看起来没问题吗？
+
+❯ 没问题 
+
+● 第 2 部分：数据库设计
+
+  SQLite 表结构
+
+  -- 科目表
+  CREATE TABLE subjects (
+      id INTEGER PRIMARY KEY AUTOINCREMENT,
+      name TEXT NOT NULL UNIQUE,        -- 科目名称（如：数学、英语）
+      color TEXT DEFAULT '#ff6e00',     -- 显示颜色
+      created_at TEXT DEFAULT (datetime('now'))
+  );
+
+  -- 题目表（全局题库，去重核心）
+  CREATE TABLE questions (
+      id INTEGER PRIMARY KEY AUTOINCREMENT,
+      content_hash TEXT UNIQUE NOT NULL,  -- 内容哈希（用于去重）
+      type TEXT NOT NULL,                 -- 题目类型：single, multiple, judge, 
+  fill
+      content TEXT NOT NULL,              -- 题目内容
+      options TEXT,                       -- 选项（JSON）
+      answer TEXT NOT NULL,               -- 正确答案
+      analysis TEXT,                      -- 解析
+      knowledge_points TEXT,              -- 知识点（JSON 数组）
+      difficulty INTEGER DEFAULT 1,       -- 难度：1-简单, 2-中等, 3-困难
+      source TEXT,                        -- 来源（如：某次考试）
+      created_at TEXT DEFAULT (datetime('now'))
+  );
+
+  -- 错题记录表
+  CREATE TABLE mistakes (
+      id INTEGER PRIMARY KEY AUTOINCREMENT,
+      question_id INTEGER NOT NULL,       -- 关联题目
+      subject_id INTEGER NOT NULL,        -- 所属科目
+      wrong_answer TEXT,                  -- 当时的错误答案
+      note TEXT,                          -- 个人笔记
+      is_favorite INTEGER DEFAULT 0,      -- 是否收藏
+      mastery_level INTEGER DEFAULT 0,    -- 掌握程度：0-未知, 1-熟悉, 2-掌握
+      review_count INTEGER DEFAULT 0,     -- 复习次数
+      last_review_at TEXT,                -- 最后复习时间
+      created_at TEXT DEFAULT (datetime('now')),
+      updated_at TEXT DEFAULT (datetime('now')),
+      FOREIGN KEY (question_id) REFERENCES questions(id),
+      FOREIGN KEY (subject_id) REFERENCES subjects(id)
+  );
+
+  -- 试卷表
+  CREATE TABLE exams (
+      id INTEGER PRIMARY KEY AUTOINCREMENT,
+      name TEXT NOT NULL,                 -- 试卷名称
+      config TEXT NOT NULL,               -- 筛选配置（JSON）
+      question_ids TEXT NOT NULL,         -- 题目 ID 列表（JSON 数组）
+      created_at TEXT DEFAULT (datetime('now'))
+  );
+
+  -- 练习记录表
+  CREATE TABLE practice_records (
+      id INTEGER PRIMARY KEY AUTOINCREMENT,
+      exam_id INTEGER NOT NULL,           -- 关联试卷
+      started_at TEXT NOT NULL,           -- 开始时间
+      completed_at TEXT,                  -- 完成时间
+      time_spent INTEGER DEFAULT 0,       -- 耗时（秒）
+      total_count INTEGER NOT NULL,       -- 总题数
+      correct_count INTEGER DEFAULT 0,    -- 正确数
+      wrong_count INTEGER DEFAULT 0,      -- 错误数
+      FOREIGN KEY (exam_id) REFERENCES exams(id)
+  );
+
+  -- 答题记录表（每题的答案）
+  CREATE TABLE practice_answers (
+      id INTEGER PRIMARY KEY AUTOINCREMENT,
+      record_id INTEGER NOT NULL,         -- 关联练习记录
+      mistake_id INTEGER NOT NULL,        -- 关联错题
+      user_answer TEXT,                   -- 用户答案
+      is_correct INTEGER NOT NULL,        -- 是否正确
+      time_spent INTEGER DEFAULT 0,       -- 本题耗时（秒）
+      FOREIGN KEY (record_id) REFERENCES practice_records(id),
+      FOREIGN KEY (mistake_id) REFERENCES mistakes(id)
+  );
+
+  -- 学习记录表（用于统计分析）
+  CREATE TABLE study_logs (
+      id INTEGER PRIMARY KEY AUTOINCREMENT,
+      action TEXT NOT NULL,               -- 动作：entry, practice, review
+      count INTEGER DEFAULT 1,            -- 数量
+      duration INTEGER DEFAULT 0,         -- 时长（秒）
+      created_at TEXT DEFAULT (datetime('now'))
+  );
+
+  数据库索引
+
+  -- 加速查询的索引
+  CREATE INDEX idx_mistakes_subject ON mistakes(subject_id);
+  CREATE INDEX idx_mistakes_mastery ON mistakes(mastery_level);
+  CREATE INDEX idx_mistakes_favorite ON mistakes(is_favorite);
+  CREATE INDEX idx_questions_type ON questions(type);
+  CREATE INDEX idx_questions_difficulty ON questions(difficulty);
+  CREATE INDEX idx_practice_records_date ON practice_records(started_at);
+  CREATE INDEX idx_study_logs_date ON study_logs(created_at);
+
+  关系图
+
+  subjects (1) ──────── (N) mistakes
+                             │
+                             │
+  questions (1) ──────── (N) mistakes ──────── (N) practice_answers
+                             │                       │
+                             │                       │
+                        (1) exams ──────────── (N) practice_records
+                                                         │
+                                                         │
+                                                 study_logs
+
+  这一部分看起来没问题吗？
+
+❯ 错题分类：                                                                
+                                                                            
+  1. **政治理论**（马思、毛思、中特、时政、党史）                           
+  2. **常识判断**（法律、历史、地理、经济、人文、科技）                     
+  3. **言语理解**（逻辑填空、片段阅读、语句表达）                           
+  4. **数量关系**（简单计算、行程问题、工程问题、概率问题、几何问题、经济利 
+  润、排列组合）                                                            
+  5. **判断推理**（图形推理、定义判断、类比推理、逻辑判断）                 
+
+● 明白了！这是公务员考试的分类。让我更新数据库设计以适应这个结构：
+
+● 第 2 部分（更新）：数据库设计
+
+  科目结构设计
+
+  基于你提供的分类，我建议采用 两级分类结构：
+
+  一级分类（subjects 表）          二级分类（knowledge_points）
+  ├── 政治理论                    ├── 马思
+  │                              ├── 毛思
+  │                              ├── 中特
+  │                              ├── 时政
+  │                              └── 党史
+  │
+  ├── 常识判断                    ├── 法律
+  │                              ├── 历史
+  │                              ├── 地理
+  │                              ├── 经济
+  │                              ├── 人文
+  │                              └── 科技
+  │
+  ├── 言语理解                    ├── 逻辑填空
+  │                              ├── 片段阅读
+  │                              └── 语句表达
+  │
+  ├── 数量关系                    ├── 简单计算
+  │                              ├── 行程问题
+  │                              ├── 工程问题
+  │                              ├── 概率问题
+  │                              ├── 几何问题
+  │                              ├── 经济利润
+  │                              └── 排列组合
+  │
+  └── 判断推理                    ├── 图形推理
+                                ├── 定义判断
+                                ├── 类比推理
+                                └── 逻辑判断
+
+  更新后的表结构
+
+  -- 科目表（预填充5个一级分类）
+  CREATE TABLE subjects (
+      id INTEGER PRIMARY KEY AUTOINCREMENT,
+      name TEXT NOT NULL UNIQUE,        -- 
+  政治理论、常识判断、言语理解、数量关系、判断推理
+      color TEXT NOT NULL,              -- 显示颜色（区分不同科目）
+      icon TEXT,                        -- 图标名称
+      sort_order INTEGER DEFAULT 0,     -- 显示顺序
+      created_at TEXT DEFAULT (datetime('now'))
+  );
+
+  -- 题目表（knowledge_points 存储二级分类）
+  CREATE TABLE questions (
+      id INTEGER PRIMARY KEY AUTOINCREMENT,
+      content_hash TEXT UNIQUE NOT NULL,
+      type TEXT NOT NULL,               -- 题目类型
+      content TEXT NOT NULL,            -- 题目内容
+      options TEXT,                     -- 选项（JSON）
+      answer TEXT NOT NULL,             -- 正确答案
+      analysis TEXT,                    -- 解析
+      knowledge_point TEXT NOT NULL,    -- 二级分类（如：逻辑填空、行程问题）
+      difficulty INTEGER DEFAULT 1,     -- 难度：1-简单, 2-中等, 3-困难
+      source TEXT,                      -- 来源
+      created_at TEXT DEFAULT (datetime('now'))
+  );
+
+  -- 错题记录表
+  CREATE TABLE mistakes (
+      id INTEGER PRIMARY KEY AUTOINCREMENT,
+      question_id INTEGER NOT NULL,
+      subject_id INTEGER NOT NULL,      -- 一级分类
+      wrong_answer TEXT,
+      note TEXT,
+      is_favorite INTEGER DEFAULT 0,
+      mastery_level INTEGER DEFAULT 0,  -- 0-未知, 1-熟悉, 2-掌握
+      review_count INTEGER DEFAULT 0,
+      last_review_at TEXT,
+      created_at TEXT DEFAULT (datetime('now')),
+      updated_at TEXT DEFAULT (datetime('now')),
+      FOREIGN KEY (question_id) REFERENCES questions(id),
+      FOREIGN KEY (subject_id) REFERENCES subjects(id)
+  );
+
+  预置数据
+
+  应用初始化时自动创建 5 个一级分类：
+
+  // 初始化科目数据
+  const INITIAL_SUBJECTS: &[(&str, &str, &str, i32)] = &[
+      ("政治理论", "#ff6e00", "book", 1),
+      ("常识判断", "#52c41a", "compass", 2),
+      ("言语理解", "#1890ff", "chat", 3),
+      ("数量关系", "#722ed1", "calculator", 4),
+      ("判断推理", "#fa8c16", "connection", 5),
+  ];
+
+  题目类型
+
+  type 字段可选值：
+  ├── single      -- 单选题
+  ├── multiple    -- 多选题
+  ├── judge       -- 判断题
+  └── fill        -- 填空题
+
+  这个分类结构符合你的预期吗？
+
+❯ 题目类型仅有单选题，录入错题时直接放入 @temp.md                           
+  中的错题格式，需要自动识别正确答案和解析以及其他信息                      
+  ⎿  Read temp.md (29 lines)
+
+● 明白了！这是实际使用的错题格式。让我根据这个示例更新设计：
+
+  第 2 部分（再次更新）：数据库设计
+
+  题目格式分析
+
+  从 temp.md 示例中，需要自动解析：
+
+  字段                    提取规则
+  ─────────────────────────────────────────────
+  题目内容                第一行（到第一个选项前）
+  选项 A/B/C/D           **A**xxx **B**xxx ...
+  我的答案                "我的答案：xxx"
+  正确答案                "正确答案：xxx"
+  答题用时                "答题用时：**xx秒**"
+  全站正确率              "全站正确率：**xx%**"
+  解析                    "解析"之后的内容
+  ─────────────────────────────────────────────
+
+  简化后的表结构
+
+  -- 科目表（5个一级分类）
+  CREATE TABLE subjects (
+      id INTEGER PRIMARY KEY AUTOINCREMENT,
+      name TEXT NOT NULL UNIQUE,        -- 
+  政治理论、常识判断、言语理解、数量关系、判断推理
+      color TEXT NOT NULL,
+      icon TEXT,
+      sort_order INTEGER DEFAULT 0,
+      created_at TEXT DEFAULT (datetime('now'))
+  );
+
+  -- 题目表（只有单选题）
+  CREATE TABLE questions (
+      id INTEGER PRIMARY KEY AUTOINCREMENT,
+      content_hash TEXT UNIQUE NOT NULL,  -- 内容哈希（用于去重）
+      content TEXT NOT NULL,               -- 题目内容
+      option_a TEXT NOT NULL,              -- 选项 A
+      option_b TEXT NOT NULL,              -- 选项 B
+      option_c TEXT NOT NULL,              -- 选项 C
+      option_d TEXT NOT NULL,              -- 选项 D
+      answer TEXT NOT NULL,                -- 正确答案（A/B/C/D）
+      analysis TEXT,                       -- 解析
+      knowledge_point TEXT NOT NULL,       -- 二级分类（录入时选择）
+      difficulty INTEGER DEFAULT 1,        -- 难度：1-简单, 2-中等, 3-困难
+      correct_rate REAL,                   -- 全站正确率（0-100）
+      created_at TEXT DEFAULT (datetime('now'))
+  );
+
+  -- 错题记录表
+  CREATE TABLE mistakes (
+      id INTEGER PRIMARY KEY AUTOINCREMENT,
+      question_id INTEGER NOT NULL,
+      subject_id INTEGER NOT NULL,         -- 一级分类（录入时选择）
+      wrong_answer TEXT NOT NULL,          -- 我的错误答案（A/B/C/D）
+      time_spent INTEGER DEFAULT 0,        -- 答题用时（秒）
+      note TEXT,                           -- 个人笔记
+      is_favorite INTEGER DEFAULT 0,       -- 是否收藏
+      mastery_level INTEGER DEFAULT 0,     -- 0-未知, 1-熟悉, 2-掌握
+      review_count INTEGER DEFAULT 0,      -- 复习次数
+      last_review_at TEXT,                 -- 最后复习时间
+      created_at TEXT DEFAULT (datetime('now')),
+      updated_at TEXT DEFAULT (datetime('now')),
+      FOREIGN KEY (question_id) REFERENCES questions(id),
+      FOREIGN KEY (subject_id) REFERENCES subjects(id)
+  );
+
+  -- 其他表（exams, practice_records, practice_answers, study_logs）保持不变
+
+  录入流程
+
+  1. 用户粘贴错题到 temp.md
+         ↓
+  2. 点击"录入错题"按钮
+         ↓
+  3. 系统解析 temp.md
+     ┌─────────────────────────────────┐
+     │ 提取：题目、选项、答案、解析等   │
+     └─────────────────────────────────┘
+         ↓
+  4. 弹出确认对话框
+     ┌─────────────────────────────────┐
+     │ 显示解析的内容让用户确认         │
+     │ 用户选择：科目 + 二级分类        │
+     │ （可选）修改解析结果             │
+     └─────────────────────────────────┘
+         ↓
+  5. 保存到数据库
+     - 检查 content_hash 是否已存在
+     - 存在则只创建 mistakes 记录
+     - 不存在则先创建 questions 再创建 mistakes
+
+  解析器（Rust 实现）
+
+  pub fn parse_mistake_text(text: &str) -> Result<ParsedMistake, ParseError> {
+      // 1. 提取题目内容（第一行）
+      // 2. 提取选项（**A**xxx **B**xxx ...）
+      // 3. 提取"我的答案：X"
+      // 4. 提取"正确答案：X"
+      // 5. 提取"答题用时：**XX秒**"
+      // 6. 提取"全站正确率：**XX%**"
+      // 7. 提取"解析"后的内容
+  }
+
+  题目类型简化
+
+  由于只有单选题，移除 type 字段，答案直接存储为 A/B/C/D。
+
+  这个更新后的设计符合预期吗？
+
+❯ 录入流程是：用户选择科目和二级分类，再直接将错题粘贴到录入错题的文本框，  
+  系统解析，显示解析后的结果，保存到数据库                                  
+
+● 明白了！不需要 temp.md 中转，直接在界面粘贴。让我更新录入流程：
+
+  录入流程（更正）
+
+  ┌─────────────────────────────────────────────────────────┐
+  │                    错题录入页面                          │
+  ├─────────────────────────────────────────────────────────┤
+  │                                                         │
+  │  第一步：选择分类                                        │
+  │  ┌──────────────┐  ┌──────────────┐                    │
+  │  │ 一级分类 ▼   │  │ 二级分类 ▼   │                    │
+  │  │ 政治理论     │  │ 历史         │                    │
+  │  └──────────────┘  └──────────────┘                    │
+  │                                                         │
+  │  第二步：粘贴错题                                        │
+  │  ┌─────────────────────────────────────────────────┐   │
+  │  │ 列选项中，最直接体现了生命新陈代谢的是：        │   │
+  │  │                                                  │   │
+  │  │ **A**长江后浪推前浪，一浪高过一浪                │   │
+  │  │ **B**今春，香肌消几分，履带宽三寸                │   │
+  │  │ **C**江畔何人初见月，江月何年初照人              │   │
+  │  │ **D**庭中地白树栖鸦，冷露无声湿桂花              │   │
+  │  │                                                  │   │
+  │  │ 我的答案：D 正确答案：B                          │   │
+  │  │                                                  │   │
+  │  │ 答题用时：**17秒**                                │   │
+  │  │                                                  │   │
+  │  │ 全站正确率：**54%**                              │   │
+  │  │                                                  │   │
+  │  │ 解析                                             │   │
+  │  │                                                  │   │
+  │  │ 【思路】                                         │   │
+  │  │ A项：...                                         │   │
+  │  │ B项：...                                         │   │
+  │  │                                                  │   │
+  │  └─────────────────────────────────────────────────┘   │
+  │                                                         │
+  │  [ 解析并预览 ]                                        │
+  │                                                         │
+  └─────────────────────────────────────────────────────────┘
+                        ↓ 点击解析按钮
+  ┌─────────────────────────────────────────────────────────┐
+  │                    解析结果预览                          │
+  ├─────────────────────────────────────────────────────────┤
+  │  题目：列选项中，最直接体现了生命新陈代谢的是：        │
+  │                                                         │
+  │  A. 长江后浪推前浪，一浪高过一浪                        │
+  │  B. 今春，香肌消几分，履带宽三寸  ✅ 正确答案           │
+  │  C. 江畔何人初见月，江月何年初照人                      │
+  │  D. 庭中地白树栖鸦，冷露无声湿桂花                      │
+  │                                                         │
+  │  我的答案：D   答题用时：17秒   全站正确率：54%         │
+  │                                                         │
+  │  解析：                                                 │
+  │  【思路】                                               │
+  │  A项："长江后浪推前浪..."                                │
+  │  B项："今春，香肌消几分..."                              │
+  │                                                         │
+  │  ┌─────────────────┐  ┌─────────────────┐              │
+  │  │   重新解析       │  │   保存到数据库   │              │
+  │  └─────────────────┘  └─────────────────┘              │
+  │                                                         │
+  └─────────────────────────────────────────────────────────┘
+                        ↓ 点击保存
+                        ↓ 检查去重 → 保存成功 → 清空输入框
+
+  错题录入页面 (MistakeEntryView.vue)
+
+  <template>
+    <div class="mistake-entry">
+      <!-- 第一步：选择分类 -->
+      <el-form-item label="选择分类">
+        <el-select v-model="selectedSubject" placeholder="一级分类">
+          <el-option v-for="s in subjects" :key="s.id" :label="s.name"
+  :value="s.id" />
+        </el-select>
+        <el-select v-model="selectedKnowledgePoint" placeholder="二级分类">
+          <el-option v-for="kp in knowledgePoints" :key="kp" :label="kp"
+  :value="kp" />
+        </el-select>
+      </el-form-item>
+
+      <!-- 第二步：粘贴错题 -->
+      <el-form-item label="粘贴错题">
+        <el-input
+          v-model="rawText"
+          type="textarea"
+          :rows="15"
+          placeholder="请粘贴错题内容..."
+        />
+      </el-form-item>
+
+      <!-- 解析按钮 -->
+      <el-button type="primary" @click="parseMistake">解析并预览</el-button>
+
+      <!-- 解析结果预览（弹出对话框） -->
+      <MistakePreviewDialog
+        v-model="showPreview"
+        :parsed-data="parsedData"
+        @confirm="saveMistake"
+        @retry="showPreview = false"
+      />
+    </div>
+  </template>
+
+  这个录入流程符合你的预期吗？
+
+❯ 粘贴后自动解析，不需要解析按钮 
+
+● 明白了！粘贴后自动解析，更流畅。让我更新：
+
+  录入流程（更新）
+
+  ┌─────────────────────────────────────────────────────────┐
+  │                    错题录入页面                          │
+  ├─────────────────────────────────────────────────────────┤
+  │                                                         │
+  │  第一步：选择分类                                        │
+  │  ┌──────────────┐  ┌──────────────┐                    │
+  │  │ 一级分类 ▼   │  │ 二级分类 ▼   │                    │
+  │  └──────────────┘  └──────────────┘                    │
+  │                                                         │
+  │  第二步：粘贴错题（自动解析）                            │
+  │  ┌─────────────────────────────────────────────────┐   │
+  │  │ (粘贴内容后自动触发解析，显示预览)                │   │
+  │  │                                                  │   │
+  │  └─────────────────────────────────────────────────┘   │
+  │                                                         │
+  │  ┌─────────────────────────────────────────────────┐   │
+  │  │              解析结果预览                         │   │
+  │  │  ─────────────────────────────────────────────  │   │
+  │  │  题目：列选项中，最直接体现了生命新陈代谢的是：  │   │
+  │  │                                                  │   │
+  │  │  A. 长江后浪推前浪，一浪高过一浪                  │   │
+  │  │  B. 今春，香肌消几分，履带宽三寸  ✅ 正确答案     │   │
+  │  │  C. 江畔何人初见月，江月何年初照人                │   │
+  │  │  D. 庭中地白树栖鸦，冷露无声湿桂花                │   │
+  │  │                                                  │   │
+  │  │  我的答案：D   答题用时：17秒   全站正确率：54%  │   │
+  │  │                                                  │   │
+  │  │  [编辑] [保存到数据库]                           │   │
+  │  └─────────────────────────────────────────────────┘   │
+  │                                                         │
+  └─────────────────────────────────────────────────────────┘
+
+  错题录入页面
+
+  <template>
+    <div class="mistake-entry">
+      <!-- 选择分类 -->
+      <el-form-item label="选择分类">
+        <el-select v-model="selectedSubject" placeholder="一级分类">
+          <el-option v-for="s in subjects" :key="s.id" :label="s.name"
+  :value="s.id" />
+        </el-select>
+        <el-select v-model="selectedKnowledgePoint" placeholder="二级分类">
+          <el-option v-for="kp in knowledgePoints" :key="kp" :label="kp"
+  :value="kp" />
+        </el-select>
+      </el-form-item>
+
+      <!-- 粘贴错题 - 监听粘贴事件自动解析 -->
+      <el-form-item label="粘贴错题">
+        <el-input
+          v-model="rawText"
+          type="textarea"
+          :rows="8"
+          placeholder="请粘贴错题内容..."
+          @paste="handlePaste"
+        />
+      </el-form-item>
+
+      <!-- 解析结果预览（解析成功后自动显示） -->
+      <div v-if="parsedData" class="preview-card">
+        <QuestionCard :question="parsedData" mode="preview" />
+        <div class="actions">
+          <el-button @click="editingParsed = true">编辑</el-button>
+          <el-button type="primary"
+  @click="saveMistake">保存到数据库</el-button>
+        </div>
+      </div>
+    </div>
+  </template>
+
+  <script setup lang="ts">
+  const handlePaste = async () => {
+    // 等待内容粘贴完成
+    await nextTick()
+    // 自动调用解析
+    if (rawText.value.trim()) {
+      parsedData.value = await parseMistakeText(rawText.value)
+    }
+  }
+  </script>
+
+  这个流程对吗？ 确认后继续下一部分。
+
+❯ 对的 
+
+● 第 3 部分：功能模块设计
+
+  核心功能模块
+
+  ┌─────────────────────────────────────────────────────────────┐
+  │                      功能模块概览                            │
+  ├─────────────────────────────────────────────────────────────┤
+  │                                                             │
+  │  ┌─────────────┐  ┌─────────────┐  ┌─────────────┐         │
+  │  │  错题录入    │  │  错题学习    │  │  统计分析    │         │
+  │  │             │  │             │  │             │         │
+  │  │ • 粘贴录入   │  │ • 智能组卷   │  │ • 基础统计   │         │
+  │  │ • 自动解析   │  │ • 在线答题   │  │ • 趋势图表   │         │
+  │  │ • 题目去重   │  │ • 结果分析   │  │ • 薄弱分析   │         │
+  │  └─────────────┘  └─────────────┘  └─────────────┘         │
+  │                                                             │
+  │  ┌─────────────┐  ┌─────────────┐                           │
+  │  │  错题管理    │  │  数据管理    │                           │
+  │  │             │  │             │                           │
+  │  │ • 错题列表   │  │ • 导出 JSON  │                           │
+  │  │ • 详情编辑   │  │ • 导入 JSON  │                           │
+  │  │ • 收藏标记   │  │ • 数据备份   │                           │
+  │  └─────────────┘  └─────────────┘                           │
+  │                                                             │
+  └─────────────────────────────────────────────────────────────┘
+
+  模块 1：错题录入
+
+  ┌──────────┬───────────────────────────────────────────────────┐
+  │   功能   │                       描述                        │
+  ├──────────┼───────────────────────────────────────────────────┤
+  │ 选择分类 │ 一级分类（5个）+ 二级分类（根据一级分类动态显示） │
+  ├──────────┼───────────────────────────────────────────────────┤
+  │ 粘贴录入 │ 粘贴后自动解析题目内容                            │
+  ├──────────┼───────────────────────────────────────────────────┤
+  │ 解析预览 │ 显示解析结果，可手动编辑                          │
+  ├──────────┼───────────────────────────────────────────────────┤
+  │ 题目去重 │ 基于 content_hash 自动检测重复题目                │
+  ├──────────┼───────────────────────────────────────────────────┤
+  │ 保存保存 │ 创建 question 和 mistake 记录                     │
+  └──────────┴───────────────────────────────────────────────────┘
+
+  模块 2：错题学习
+
+  智能组卷设置页面
+  ┌─────────────────────────────────────────────────┐
+  │ 筛选条件                                         │
+  │ ┌──────────────┐  ┌──────────────┐              │
+  │ │ 科目：全选 ▼  │  │ 题目数量 ▼   │              │
+  │ └──────────────┘  │ 10 题        │              │
+  │                   └──────────────┘              │
+  │ ┌──────────────┐  ┌──────────────┐              │
+  │ │ 掌握程度 ▼   │  │ 排序方式 ▼   │              │
+  │ │ ☑ 未知       │  │ 随机         │              │
+  │ │ ☑ 熟悉       │  └──────────────┘              │
+  │ │ ☑ 掌握       │                                 │
+  │ └──────────────┘                                 │
+  │                                                  │
+  │ ┌──────────────────────────────────────────┐   │
+  │ │ 可用题目：156 题     [ 开始练习 ]        │   │
+  │ └──────────────────────────────────────────┘   │
+  └─────────────────────────────────────────────────┘
+
+  练习页面
+  ┌─────────────────────────────────────────────────┐
+  │ [ 题目 3 / 10 ]                    [ 退出练习 ]  │
+  │ ─────────────────────────────────────────────── │
+  │                                                  │
+  │  题目：列选项中，最直接体现了生命新陈代谢的是：  │
+  │                                                  │
+  │  ○ A. 长江后浪推前浪，一浪高过一浪                │
+  │  ● B. 今春，香肌消几分，履带宽三寸                │
+  │  ○ C. 江畔何人初见月，江月何年初照人              │
+  │  ○ D. 庭中地白树栖鸦，冷露无声湿桂花              │
+  │                                                  │
+  │ ─────────────────────────────────────────────── │
+  │ [ 上一题 ]              [ 下一题 ]               │
+  │                                                  │
+  └─────────────────────────────────────────────────┘
+
+  ┌──────────┬─────────────────────────────────────┐
+  │   功能   │                描述                 │
+  ├──────────┼─────────────────────────────────────┤
+  │ 智能组卷 │ 按科目、掌握程度筛选，随机选取题目  │
+  ├──────────┼─────────────────────────────────────┤
+  │ 在线答题 │ 点击选项选择答案，支持上一题/下一题 │
+  ├──────────┼─────────────────────────────────────┤
+  │ 答题记录 │ 记录每题答案和耗时                  │
+  ├──────────┼─────────────────────────────────────┤
+  │ 结果分析 │ 练习结束后显示正确率、错题回顾      │
+  └──────────┴─────────────────────────────────────┘
+
+  模块 3：错题管理
+
+  错题列表页面
+  ┌─────────────────────────────────────────────────────────────┐
+  │ [ 全部 ] [ 收藏 ] [ 政治理论 ] [ 常识判断 ] ...              │
+  │ ─────────────────────────────────────────────────────────── │
+  │ 搜索：[_______________]  掌握程度：[全部 ▼]                 │
+  │ ─────────────────────────────────────────────────────────── │
+  │                                                             │
+  │ ┌───────────────────────────────────────────────────────┐  │
+  │ │ 📌 政治理论  │  昨天  │  熟悉  │  [收藏]              │  │
+  │ │ 列选项中，最直接体现了生命新陈代谢的是：...             │  │
+  │ │ 我的答案：D  │  正确答案：B                            │  │
+  │ └───────────────────────────────────────────────────────┘  │
+  │                                                             │
+  │ ┌───────────────────────────────────────────────────────┐  │
+  │ │ 常识判断  │  3天前  │  未知  │                        │  │
+  │ │ 下列关于法律的说法正确的是：...                         │  │
+  │ │ 我的答案：A  │  正确答案：C                            │  │
+  │ └───────────────────────────────────────────────────────┘  │
+  │                                                             │
+  └─────────────────────────────────────────────────────────────┘
+
+  ┌──────────┬────────────────────────────┐
+  │   功能   │            描述            │
+  ├──────────┼────────────────────────────┤
+  │ 错题列表 │ 按科目、收藏、掌握程度筛选 │
+  ├──────────┼────────────────────────────┤
+  │ 搜索功能 │ 按题目内容搜索             │
+  ├──────────┼────────────────────────────┤
+  │ 详情查看 │ 查看完整题目和解析         │
+  ├──────────┼────────────────────────────┤
+  │ 编辑功能 │ 修改题目、答案、解析       │
+  ├──────────┼────────────────────────────┤
+  │ 删除功能 │ 单个删除或批量删除         │
+  ├──────────┼────────────────────────────┤
+  │ 收藏标记 │ 标记重点错题               │
+  └──────────┴────────────────────────────┘
+
+  模块 4：统计分析
+
+  统计分析页面
+  ┌─────────────────────────────────────────────────────────────┐
+  │  ┌─────────────┐  ┌─────────────┐  ┌─────────────┐          │
+  │  │   256       │  │    45       │  │   67.5%     │          │
+  │  │  错题总数    │  │  已掌握     │  │  平均正确率  │          │
+  │  └─────────────┘  └─────────────┘  └─────────────┘          │
+  │                                                             │
+  │  ┌─────────────────────────────────────────────────────┐   │
+  │  │              正确率趋势图 (近7天)                     │   │
+  │  │  80% │        ╭─╮                                    │   │
+  │  │  60% │    ╭─╮─╯ │                                    │   │
+  │  │  40% │╭─╮─╯                                      │   │
+  │  │  20% └────────────────────────────────────          │   │
+  │  │      一  二  三  四  五  六  日                      │   │
+  │  └─────────────────────────────────────────────────────┘   │
+  │                                                             │
+  │  ┌─────────────────────────────────────────────────────┐   │
+  │  │              知识点薄弱分析                           │   │
+  │  │  │████████████████████░░░░░░░░│  行程问题  15题     │   │
+  │  │  │███████████████░░░░░░░░░░░░░│  概率问题  12题     │   │
+  │  │  │█████████████░░░░░░░░░░░░░░░│  几何问题   9题     │   │
+  │  └─────────────────────────────────────────────────────┘   │
+  │                                                             │
+  │  ┌─────────────────────────────────────────────────────┐   │
+  │  │              学习时长统计                            │   │
+  │  │  本周学习：5小时23分  │  总学习：45小时12分          │   │
+  │  └─────────────────────────────────────────────────────┘   │
+  │                                                             │
+  └─────────────────────────────────────────────────────────────┘
+
+  ┌────────────┬──────────────────────────────────┐
+  │    功能    │               描述               │
+  ├────────────┼──────────────────────────────────┤
+  │ 基础统计   │ 错题总数、已掌握数量、平均正确率 │
+  ├────────────┼──────────────────────────────────┤
+  │ 正确率趋势 │ 近 7 天正确率折线图（ECharts）   │
+  ├────────────┼──────────────────────────────────┤
+  │ 知识点薄弱 │ 各二级分类错题数量排序           │
+  ├────────────┼──────────────────────────────────┤
+  │ 学习时长   │ 总学习时长、本周学习时长         │
+  ├────────────┼──────────────────────────────────┤
+  │ 科目分布   │ 各科目错题数量饼图               │
+  └────────────┴──────────────────────────────────┘
+
+  模块 5：数据管理
+
+  ┌──────────┬────────────────────────────┐
+  │   功能   │            描述            │
+  ├──────────┼────────────────────────────┤
+  │ 导出数据 │ 导出所有错题为 JSON 文件   │
+  ├──────────┼────────────────────────────┤
+  │ 导入数据 │ 导入 JSON 文件，合并或覆盖 │
+  ├──────────┼────────────────────────────┤
+  │ 数据备份 │ 自动备份 SQLite 数据库     │
+  └──────────┴────────────────────────────┘
+
+  这一部分看起来没问题吗？
+
+✻ Sautéed for 36s
+
+❯ 错题练习页面中要有计时，在所选的N道错题完成后可以选择提交，之后再进行批阅 
+  ，在每道题的下边显示解析，并且可以仅查看此次练习错误的题的解析            
+
+● 明白了！让我更新错题练习模块的设计：
+
+  模块 2：错题学习（更新）
+
+  练习页面（答题中）
+  ┌─────────────────────────────────────────────────┐
+  │ [ 题目 3 / 10 ]           ⏱  03:24             │
+  │ ─────────────────────────────────────────────── │
+  │                                                  │
+  │  题目：列选项中，最直接体现了生命新陈代谢的是：  │
+  │                                                  │
+  │  ○ A. 长江后浪推前浪，一浪高过一浪                │
+  │  ● B. 今春，香肌消几分，履带宽三寸                │  ← 已选
+  │  ○ C. 江畔何人初见月，江月何年初照人              │
+  │  ○ D. 庭中地白树栖鸦，冷露无声湿桂花              │
+  │                                                  │
+  │ ─────────────────────────────────────────────── │
+  │ [ 上一题 ]              [ 下一题 ]  [ 提交试卷 ]  │
+  │                                                  │
+  └─────────────────────────────────────────────────┘
+
+  练习页面（批阅结果）
+  ┌─────────────────────────────────────────────────┐
+  │ 练习完成！                      ⏱  总用时：12:35 │
+  │ ─────────────────────────────────────────────── │
+  │                                                  │
+  │  题目 1/10                                       │
+  │  ─────────────────────────────────────────       │
+  │  题目：列选项中，最直接体现了生命新陈代谢的是：  │
+  │                                                  │
+  │  ○ A. 长江后浪推前浪，一浪高过一浪                │
+  │  ● B. 今春，香肌消几分，履带宽三寸     ✅ 正确    │
+  │  ○ C. 江畔何人初见月，江月何年初照人              │
+  │  ○ D. 庭中地白树栖鸦，冷露无声湿桂花              │
+  │                                                  │
+  │  ─────────────────────────────────────────       │
+  │  我的答案：B  │  正确答案：B  │  用时：28秒      │
+  │  ─────────────────────────────────────────       │
+  │  【解析】                                        │
+  │  【思路】                                         │
+  │  A项："长江后浪推前浪..."                         │
+  │  B项："今春，香肌消几分..."体现生命新陈代谢      │
+  │                                                  │
+  │  ═══════════════════════════════════════════════ │
+  │                                                  │
+  │  题目 2/10                                       │
+  │  ─────────────────────────────────────────       │
+  │  题目：下列关于法律的说法正确的是：              │
+  │                                                  │
+  │  ● A. 法律是统治阶级意志的体现       ❌ 错误     │
+  │  ○ B. 法律是全社会共同意志的体现                 │
+  │  ○ C. 法律与道德完全无关                         │
+  │  ○ D. 法律不需要国家强制力保证实施                │
+  │                                                  │
+  │  ─────────────────────────────────────────       │
+  │  我的答案：A  │  正确答案：B  │  用时：45秒      │
+  │  ─────────────────────────────────────────       │
+  │  【解析】                                        │
+  │  【思路】                                         │
+  │  A项：法律确实是统治阶级意志的体现，但本题选B... │
+  │  B项：正确答案...                                 │
+  │                                                  │
+  │  ═══════════════════════════════════════════════ │
+  │                                                  │
+  └─────────────────────────────────────────────────┘
+  ┌─────────────────────────────────────────────────┐
+  │ [ 仅看错题 ]  [ 重新练习 ]  [ 返回首页 ]         │
+  └─────────────────────────────────────────────────┘
+
+  更新后的练习流程
+
+  1. 智能组卷
+         ↓
+  2. 开始练习（计时开始）
+     ├── 答题界面
+     ├── 显示当前题号/总题数
+     ├── 实时计时器
+     └── 答题进度保存
+         ↓
+  3. 答完所有题或点击"提交试卷"
+         ↓
+  4. 批阅结果显示
+     ├── 总用时、正确率统计
+     ├── 每题显示：我的答案 vs 正确答案
+     ├── 每题下方显示解析
+     └── 正确/错误标记
+         ↓
+  5. 可选：只看错题模式
+     └── 隐藏答对的题目，只显示错题及解析
+
+  更新后的数据库表
+
+  -- 练习记录表
+  CREATE TABLE practice_records (
+      id INTEGER PRIMARY KEY AUTOINCREMENT,
+      exam_id INTEGER NOT NULL,           -- 关联试卷
+      started_at TEXT NOT NULL,           -- 开始时间
+      completed_at TEXT NOT NULL,         -- 完成时间
+      time_spent INTEGER NOT NULL,        -- 耗时（秒）
+      total_count INTEGER NOT NULL,       -- 总题数
+      correct_count INTEGER NOT NULL,     -- 正确数
+      wrong_count INTEGER NOT NULL,       -- 错误数
+      FOREIGN KEY (exam_id) REFERENCES exams(id)
+  );
+
+  -- 答题记录表（每题的答案）
+  CREATE TABLE practice_answers (
+      id INTEGER PRIMARY KEY AUTOINCREMENT,
+      record_id INTEGER NOT NULL,         -- 关联练习记录
+      mistake_id INTEGER NOT NULL,        -- 关联错题
+      user_answer TEXT NOT NULL,          -- 用户答案
+      is_correct INTEGER NOT NULL,        -- 是否正确
+      time_spent INTEGER NOT NULL,        -- 本题耗时（秒）
+      FOREIGN KEY (record_id) REFERENCES practice_records(id),
+      FOREIGN KEY (mistake_id) REFERENCES mistakes(id)
+  );
+
+  Rust API 设计
+
+  // 练习相关命令
+  #[tauri::command]
+  async fn create_exam(config: ExamConfig) -> Result<i64, String>
+
+  #[tauri::command]
+  async fn start_practice(exam_id: i64) -> Result<PracticeSession, String>
+
+  #[tauri::command]
+  async fn save_answer(session_id: i64, question_index: i32, answer: String) ->
+  Result<(), String>
+
+  #[tauri::command]
+  async fn submit_exam(session_id: i64) -> Result<PracticeResult, String>
+
+  #[tauri::command]
+  async fn get_practice_result(record_id: i64, only_wrong: bool) ->
+  Result<Vec<QuestionResult>, String>
+
+  这个更新后的练习流程符合预期吗？
+
+✻ Worked for 55s
+
+❯   练习页面（答题中）提交试卷按钮放在右上方计时的右边 
+
+● 明白了！让我更新练习页面的布局：
+
+  练习页面（答题中）- 更新布局
+
+  ┌─────────────────────────────────────────────────┐
+  │ [ 题目 3 / 10 ]           ⏱  03:24   [ 提交试卷 ]│
+  │ ─────────────────────────────────────────────── │
+  │                                                  │
+  │  题目：列选项中，最直接体现了生命新陈代谢的是：  │
+  │                                                  │
+  │  ○ A. 长江后浪推前浪，一浪高过一浪                │
+  │  ● B. 今春，香肌消几分，履带宽三寸                │  ← 已选
+  │  ○ C. 江畔何人初见月，江月何年初照人              │
+  │  ○ D. 庭中地白树栖鸦，冷露无声湿桂花              │
+  │                                                  │
+  │ ─────────────────────────────────────────────── │
+  │ [ 上一题 ]              [ 下一题 ]               │
+  │                                                  │
+  └─────────────────────────────────────────────────┘
+
+  页面头部布局
+
+  <template>
+    <div class="practice-view">
+      <!-- 顶部状态栏 -->
+      <div class="practice-header">
+        <div class="progress">
+          题目 <span class="current">{{ currentIndex + 1 }}</span> / {{
+  totalCount }}
+        </div>
+        <div class="header-right">
+          <div class="timer">⏱ {{ formattedTime }}</div>
+          <el-button type="primary" size="small" @click="confirmSubmit">
+            提交试卷
+          </el-button>
+        </div>
+      </div>
+
+      <!-- 题目内容 -->
+      <QuestionCard :question="currentQuestion" v-model="currentAnswer" />
+
+      <!-- 底部导航 -->
+      <div class="practice-footer">
+        <el-button :disabled="currentIndex === 0" @click="previousQuestion">
+          上一题
+        </el-button>
+        <el-button :disabled="currentIndex === totalCount - 1"
+  @click="nextQuestion">
+          下一题
+        </el-button>
+      </div>
+    </div>
+  </template>
+
+  <style scoped>
+  .practice-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px;
+    border-bottom: 1px solid #eee;
+  }
+
+  .header-right {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+  }
+
+  .timer {
+    font-family: monospace;
+    font-size: 18px;
+  }
+  </style>
+
+  这样对吗？ 确认后继续下一部分。
+
+❯ 对的 
+
+● 第 4 部分：UI 页面设计
+
+  整体布局
+
+  ┌─────────────────────────────────────────────────────────────┐
+  │  ╔═════════════════════════════════════════════════════════╗│
+  │  ║  侧边栏              主内容区                            ║│
+  │  ╠═══════════════════════╦═════════════════════════════════╣│
+  │  ║                     ║                                   ║│
+  │  ║  📝 录入错题         ║     (当前页面内容)               ║│
+  │  ║  📚 错题列表         ║                                   ║│
+  │  ║  🎯 开始练习         ║                                   ║│
+  │  ║  📊 统计分析         ║                                   ║│
+  │  ║  ⚙️  设置            ║                                   ║│
+  │  ║                     ║                                   ║│
+  │  ╚═══════════════════════╩═════════════════════════════════╝│
+  └─────────────────────────────────────────────────────────────┘
+
+  页面 1：错题录入
+
+  ┌─────────────────────────────────────────────────────────────┐
+  │  ╔═════╗  录入错题                                           │
+  │  ║  📝 ║                                                    │
+  │  ╚═════╝                                                    │
+  ├─────────────────────────────────────────────────────────────┤
+  │                                                             │
+  │  选择分类                                                   │
+  │  ┌──────────────────┐  ┌──────────────────┐                │
+  │  │ 政治理论     ▼   │  │ 法律        ▼   │  ← 二级分类动态  │
+  │  └──────────────────┘  └──────────────────┘                │
+  │                                                             │
+  │  粘贴错题内容                                               │
+  │  ┌─────────────────────────────────────────────────────┐   │
+  │  │ (粘贴后自动解析)                                    │   │
+  │  │                                                     │   │
+  │  └─────────────────────────────────────────────────────┘   │
+  │                                                             │
+  │  ┌─────────────────────────────────────────────────────┐   │
+  │  │  ╔═══════════════════════════════════════════════╗   │   │
+  │  │  ║  解析预览                                     ║   │   │
+  │  │  ║  ─────────────────────────────────────────    ║   │   │
+  │  │  ║                                              ║   │   │
+  │  │  ║  题目：列选项中，最直接体现了生命新陈代谢... ║   │   │
+  │  │  ║                                              ║   │   │
+  │  │  ║  A. 长江后浪推前浪，一浪高过一浪              ║   │   │
+  │  │  ║  B. 今春，香肌消几分，履带宽三寸 ✓            ║   │   │
+  │  │  ║  C. 江畔何人初见月，江月何年初照人            ║   │   │
+  │  │  ║  D. 庭中地白树栖鸦，冷露无声湿桂花            ║   │   │
+  │  │  ║                                              ║   │   │
+  │  │  ║  我的答案：D  │  用时：17秒  │  全站正确率：54% ║   │   │
+  │  │  ║                                              ║   │   │
+  │  │  ║  [ 编辑 ]            [ 保存到数据库 ]         ║   │   │
+  │  │  ╚═══════════════════════════════════════════════╝   │   │
+  │  └─────────────────────────────────────────────────────┘   │
+  │                                                             │
+  └─────────────────────────────────────────────────────────────┘
+
+  页面 2：错题列表
+
+  ┌─────────────────────────────────────────────────────────────┐
+  │  ╔═════╗  错题列表                    [ 新增错题 ]          │
+  │  ║  📚 ║                                                    │
+  │  ╚═════╝                                                    │
+  ├─────────────────────────────────────────────────────────────┤
+  │                                                             │
+  │  [ 全部 ] [ 收藏 ] [ 政治理论 ] [ 常识判断 ] ...            │
+  │  ─────────────────────────────────────────────────────────── │
+  │  搜索：[________________]  掌握程度：[ 全部 ▼ ]            │
+  │  ─────────────────────────────────────────────────────────── │
+  │                                                             │
+  │  ┌───────────────────────────────────────────────────────┐  │
+  │  │ 📌 政治  │  昨天  │  熟悉  │                        │  │
+  │  │ 列选项中，最直接体现了生命新陈代谢的是：              │  │
+  │  │ 我的答案：D  │  正确答案：B                            │  │
+  │  └───────────────────────────────────────────────────────┘  │
+  │                                                             │
+  │  ┌───────────────────────────────────────────────────────┐  │
+  │  │ 常识判断  │  3天前  │  未知  │  ⭐                    │  │
+  │  │ 下列关于法律的说法正确的是：                          │  │
+  │  │ 我的答案：A  │  正确答案：C                            │  │
+  │  └───────────────────────────────────────────────────────┘  │
+  │                                                             │
+  │  ┌───────────────────────────────────────────────────────┐  │
+  │  │数量关系  │  1周前  │  掌握  │                        │  │
+  │  │ 一辆汽车从A地开往B地，速度为60km/h...                 │  │
+  │  │ 我的答案：C  │  正确答案：B                            │  │
+  │  └───────────────────────────────────────────────────────┘  │
+  │                                                             │
+  └─────────────────────────────────────────────────────────────┘
+
+  页面 3：智能组卷
+
+  ┌─────────────────────────────────────────────────────────────┐
+  │  ╔═════╗  智能组卷                                           │
+  │  ║  🎯 ║                                                    │
+  │  ╚═════╝                                                    │
+  ├─────────────────────────────────────────────────────────────┤
+  │                                                             │
+  │  选择科目                                                   │
+  │  ☑ 政治理论   ☑ 常识判断   ☑ 言语理解                     │
+  │  ☑ 数量关系   ☑ 判断推理                                   │
+  │                                                             │
+  │  ─────────────────────────────────────────────────────────── │
+  │                                                             │
+  │  掌握程度                                                   │
+  │  ☑ 未知     ☑ 熟悉     ☑ 掌握                              │
+  │                                                             │
+  │  ─────────────────────────────────────────────────────────── │
+  │                                                             │
+  │  题目数量                                                   │
+  │  ┌──────────────────┐                                       │
+  │  │ 10 题         ▼ │                                       │
+  │  └──────────────────┘                                       │
+  │                                                             │
+  │  ─────────────────────────────────────────────────────────── │
+  │                                                             │
+  │  ┌─────────────────────────────────────────────────────┐   │
+  │  │  可用题目：156 题      [ 开始练习 ]                  │   │
+  │  └─────────────────────────────────────────────────────┘   │
+  │                                                             │
+  └─────────────────────────────────────────────────────────────┘
+
+  页面 4：练习中
+
+  ┌─────────────────────────────────────────────────────────────┐
+  │  ╔═════╗  练习中                                             │
+  │  ║  🎯 ║                                                    │
+  │  ╚═════╝                                                    │
+  ├─────────────────────────────────────────────────────────────┤
+  │                                                             │
+  │  [ 题目 3 / 10 ]           ⏱  03:24   [ 提交试卷 ]        │
+  │  ─────────────────────────────────────────────────────────── │
+  │                                                             │
+  │  题目：列选项中，最直接体现了生命新陈代谢的是：              │
+  │                                                             │
+  │  ○ A. 长江后浪推前浪，一浪高过一浪                            │
+  │  ● B. 今春，香肌消几分，履带宽三寸                            │
+  │  ○ C. 江畔何人初见月，江月何年初照人                          │
+  │  ○ D. 庭中地白树栖鸦，冷露无声湿桂花                          │
+  │                                                             │
+  │  ─────────────────────────────────────────────────────────── │
+  │  [ 上一题 ]                                    [ 下一题 ]    │
+  │                                                             │
+  └─────────────────────────────────────────────────────────────┘
+
+  页面 5：练习结果
+
+  ┌─────────────────────────────────────────────────────────────┐
+  │  ╔═════╗  练习完成                            ⏱  总用时：12:35│
+  │  ║  🎯 ║                                                   │
+  │  ╚═════╝                                                    │
+  ├─────────────────────────────────────────────────────────────┤
+  │                                                             │
+  │  ┌─────────┐  ┌─────────┐  ┌─────────┐                     │
+  │  │   8     │  │   2     │  │  80%    │                     │
+  │  │  正确   │  │  错误   │  │ 正确率  │                     │
+  │  └─────────┘  └─────────┘  └─────────┘                     │
+  │                                                             │
+  │  ─────────────────────────────────────────────────────────── │
+  │  ☑ 仅查看错题                                                │
+  │  ─────────────────────────────────────────────────────────── │
+  │                                                             │
+  │  题目 1/10                                                  │
+  │  ══════════════════════════════════════════════════════════ │
+  │  题目：列选项中，最直接体现了生命新陈代谢的是：              │
+  │                                                             │
+  │  ○ A. 长江后浪推前浪，一浪高过一浪  ✅ 正确                   │
+  │  ● B. 今春，香肌消几分，履带宽三寸                            │
+  │  ○ C. 江畔何人初见月，江月何年初照人                          │
+  │  ○ D. 庭中地白树栖鸦，冷露无声湿桂花                          │
+  │                                                             │
+  │  ─────────────────────────────────────────────────────────── │
+  │  我的答案：B  │  正确答案：B  │  用时：28秒                   │
+  │  ─────────────────────────────────────────────────────────── │
+  │  【解析】                                                    │
+  │  【思路】                                                     │
+  │  A项："长江后浪推前浪..."                                     │
+  │  B项："今春，香肌消几分..."体现生命新陈代谢                   │
+  │                                                             │
+  │  ══════════════════════════════════════════════════════════ │
+  │                                                             │
+  │  题目 2/10                                                  │
+  │  ══════════════════════════════════════════════════════════ │
+  │  题目：下列关于法律的说法正确的是：                           │
+  │                                                             │
+  │  ● A. 法律是统治阶级意志的体现  ❌ 错误                       │
+  │  ○ B. 法律是全社会共同意志的体现                             │
+  │  ○ C. 法律与道德完全无关                                     │
+  │  ○ D. 法律不需要国家强制力保证实施                            │
+  │                                                             │
+  │  ─────────────────────────────────────────────────────────── │
+  │  我的答案：A  │  正确答案：B  │  用时：45秒                   │
+  │  ─────────────────────────────────────────────────────────── │
+  │  【解析】                                                    │
+  │  【思路】                                                     │
+  │  A项不完全，本题正确答案是B...                                │
+  │                                                             │
+  │  ─────────────────────────────────────────────────────────── │
+  │                                                             │
+  └─────────────────────────────────────────────────────────────┘
+  ┌─────────────────────────────────────────────────────────────┐
+  │ [ 仅看错题 ]  [ 重新练习 ]  [ 返回首页 ]                     │
+  └─────────────────────────────────────────────────────────────┘
+
+  页面 6：统计分析
+
+  ┌─────────────────────────────────────────────────────────────┐
+  │  ╔═════╗  统计分析                                           │
+  │  ║  📊 ║                                                    │
+  │  ╚═════╝                                                    │
+  ├─────────────────────────────────────────────────────────────┤
+  │                                                             │
+  │  ┌─────────┐  ┌─────────┐  ┌─────────┐                     │
+  │  │  256    │  │   45    │  │ 67.5%   │                     │
+  │  │ 错题总数│  │ 已掌握  │  │ 平均正确率│                    │
+  │  └─────────┘  └─────────┘  └─────────┘                     │
+  │                                                             │
+  │  ══════════════════════════════════════════════════════════ │
+  │                                                             │
+  │  正确率趋势 (近7天)                                         │
+  │  ┌─────────────────────────────────────────────────────┐   │
+  │  │ 80% │        ╭─╮                                     │   │
+  │  │ 60% │    ╭─╮─╯ │                                     │   │
+  │  │ 40% │╭─╮─╯                                           │   │
+  │  │ 20% └────────────────────────────────────────         │   │
+  │  │     一  二  三  四  五  六  日                         │   │
+  │  └─────────────────────────────────────────────────────┘   │
+  │                                                             │
+  │  ══════════════════════════════════════════════════════════ │
+  │                                                             │
+  │  知识点薄弱分析                                             │
+  │  ┌─────────────────────────────────────────────────────┐   │
+  │  │ 1. 行程问题          15 题  ██████████████████      │   │
+  │  │ 2. 概率问题          12 题  ████████████████        │   │
+  │  │ 3. 几何问题           9 题  ████████████            │   │
+  │  │ 4. 定义判断           8 题  ██████████              │   │
+  │  │ 5. 类比推理           7 题  █████████               │   │
+  │  └─────────────────────────────────────────────────────┘   │
+  │                                                             │
+  │  ══════════════════════════════════════════════════════════ │
+  │                                                             │
+  │  科目分布                                                   │
+  │  ┌─────────────────────────────────────────────────────┐   │
+  │  │                                                       │   │
+  │  │                    ◆ 数量关系 35%                    │   │
+  │  │          ◆ 判断推理 28%  ◆ 言语理解 22%              │   │
+  │  │                       ◆ 常识判断 10%                 │   │
+  │  │                                    ◆ 政治理论 5%     │   │
+  │  │                                                       │   │
+  │  └─────────────────────────────────────────────────────┘   │
+  │                                                             │
+  └─────────────────────────────────────────────────────────────┘
+
+  页面 7：设置（导出/导入）
+
+  ┌─────────────────────────────────────────────────────────────┐
+  │  ╔═════╗  设置                                               │
+  │  ║  ⚙️  ║                                                   │
+  │  ╚═════╝                                                    │
+  ├─────────────────────────────────────────────────────────────┤
+  │                                                             │
+  │  ══════════════════════════════════════════════════════════ │
+  │  数据管理                                                   │
+  │  ══════════════════════════════════════════════════════════ │
+  │                                                             │
+  │  ┌─────────────────────────────────────────────────────┐   │
+  │  │  导出数据                                           │   │
+  │  │  将所有错题导出为 JSON 文件                          │   │
+  │  │  ┌───────────────────────────────────────────────┐ │   │
+  │  │  │  [ 导出 JSON ]                                │ │   │
+  │  │  └───────────────────────────────────────────────┘ │   │
+  │  └─────────────────────────────────────────────────────┘   │
+  │                                                             │
+  │  ┌─────────────────────────────────────────────────────┐   │
+  │  │  导入数据                                           │   │
+  │  │  从 JSON 文件导入错题                               │   │
+  │  │  ┌───────────────────────────────────────────────┐ │   │
+  │  │  │  [ 选择文件导入 ]                              │ │   │
+  │  │  │  ○ 合并到现有数据  ● 覆盖所有数据              │ │   │
+  │  │  └───────────────────────────────────────────────┘ │   │
+  │  └─────────────────────────────────────────────────────┘   │
+  │                                                             │
+  │  ┌─────────────────────────────────────────────────────┐   │
+  │  │  数据备份                                           │   │
+  │  │  备份 SQLite 数据库文件                             │   │
+  │  │  ┌───────────────────────────────────────────────┐ │   │
+  │  │  │  [ 备份数据库 ]                                │ │   │
+  │  │  └───────────────────────────────────────────────┘ │   │
+  │  └─────────────────────────────────────────────────────┘   │
+  │                                                             │
+  └─────────────────────────────────────────────────────────────┘
+
+  这一部分看起来没问题吗？
+
+✻ Worked for 1m 16s
+
+❯ 没问题 
+
+● 第 5 部分：导出/导入设计
+
+  导出格式（JSON）
+
+  {
+    "version": "1.0",
+    "exported_at": "2026-02-22T14:30:00+08:00",
+    "data": {
+      "subjects": [
+        {
+          "id": 1,
+          "name": "政治理论",
+          "color": "#ff6e00",
+          "icon": "book",
+          "sort_order": 1
+        }
+      ],
+      "questions": [
+        {
+          "id": 1,
+          "content_hash": "a1b2c3d4...",
+          "content": "列选项中，最直接体现了生命新陈代谢的是：",
+          "option_a": "长江后浪推前浪，一浪高过一浪",
+          "option_b": "今春，香肌消几分，履带宽三寸",
+          "option_c": "江畔何人初见月，江月何年初照人",
+          "option_d": "庭中地白树栖鸦，冷露无声湿桂花",
+          "answer": "B",
+          "analysis": "【思路】\nA项：...\nB项：...",
+          "knowledge_point": "历史",
+          "difficulty": 1,
+          "correct_rate": 54.0,
+          "created_at": "2026-02-20T10:30:00+08:00"
+        }
+      ],
+      "mistakes": [
+        {
+          "id": 1,
+          "question_id": 1,
+          "subject_id": 1,
+          "wrong_answer": "D",
+          "time_spent": 17,
+          "note": "这道题要注意理解诗句含义",
+          "is_favorite": true,
+          "mastery_level": 1,
+          "review_count": 2,
+          "last_review_at": "2026-02-21T15:20:00+08:00",
+          "created_at": "2026-02-20T10:30:00+08:00",
+          "updated_at": "2026-02-21T15:20:00+08:00"
+        }
+      ],
+      "practice_records": [
+        {
+          "id": 1,
+          "exam_id": 1,
+          "started_at": "2026-02-21T14:00:00+08:00",
+          "completed_at": "2026-02-21T14:12:35+08:00",
+          "time_spent": 755,
+          "total_count": 10,
+          "correct_count": 8,
+          "wrong_count": 2
+        }
+      ],
+      "practice_answers": [
+        {
+          "id": 1,
+          "record_id": 1,
+          "mistake_id": 1,
+          "user_answer": "B",
+          "is_correct": true,
+          "time_spent": 28
+        }
+      ]
+    }
+  }
+
+  导出/导入流程
+
+  导出流程：
+  用户点击"导出 JSON"
+         ↓
+  弹出保存对话框（默认文件名：mistakery-backup-2026-02-22.json）
+         ↓
+  选择保存位置
+         ↓
+  生成 JSON 文件
+         ↓
+  显示导出成功提示
+
+  ═══════════════════════════════════════════════════════════════
+
+  导入流程：
+  用户点击"选择文件导入"
+         ↓
+  选择 JSON 文件
+         ↓
+  验证文件格式和版本
+         ↓
+  显示导入预览
+  ┌─────────────────────────────────────────────────┐
+  │ 导入预览                                        │
+  │ ─────────────────────────────────────────────── │
+  │ 文件包含：                                      │
+  │ • 5 个科目                                      │
+  │ • 156 道题目                                    │
+  │ • 156 条错题记录                                │
+  │ • 23 条练习记录                                 │
+  │                                                  │
+  │ ○ 合并到现有数据                                │
+  │ ● 覆盖所有数据（⚠️ 会删除现有数据）              │
+  │                                                  │
+  │ [ 取消 ]              [ 确认导入 ]              │
+  └─────────────────────────────────────────────────┘
+         ↓
+  根据选择执行导入
+         ↓
+  显示导入成功提示
+
+  导入模式
+
+  ┌──────┬──────────────────────────────┬────────────────────────────┐
+  │ 模式 │             描述             │          注意事项          │
+  ├──────┼──────────────────────────────┼────────────────────────────┤
+  │ 合并 │ 保留现有数据，导入新数据     │ 根据 content_hash 去重题目 │
+  ├──────┼──────────────────────────────┼────────────────────────────┤
+  │ 覆盖 │ 删除所有现有数据，导入新数据 │ ⚠️ 不可恢复，需二次确认    │
+  └──────┴──────────────────────────────┴────────────────────────────┘
+
+  数据库备份
+
+  除了 JSON 导出，还支持直接备份 SQLite 数据库文件：
+
+  备份流程：
+  用户点击"备份数据库"
+         ↓
+  自动复制数据库文件到用户选择的目录
+         ↓
+  文件名：mistakery-db-backup-2026-02-22.db
+         ↓
+  显示备份成功提示
+
+  Rust API 设计
+
+  // 导出/导入命令
+  #[tauri::command]
+  async fn export_json() -> Result<String, String>  // 返回文件路径
+
+  #[tauri::command]
+  async fn import_json(file_path: String, mode: ImportMode) ->
+  Result<ImportStats, String>
+
+  #[tauri::command]
+  async fn backup_database() -> Result<String, String>  // 返回备份文件路径
+
+  #[tauri::command]
+  async fn validate_json(file_path: String) -> Result<ValidationResult, String>
+
+  导入验证
+
+  pub struct ValidationResult {
+      pub is_valid: bool,
+      pub version: String,
+      pub stats: ImportStats,
+      pub errors: Vec<String>,
+  }
+
+  pub struct ImportStats {
+      pub subjects_count: usize,
+      pub questions_count: usize,
+      pub mistakes_count: usize,
+      pub practice_records_count: usize,
+  }
+
+  这一部分看起来没问题吗？
+
+❯ 导入是加入错题，同时需要去重，并不会覆盖 
+
+● 明白了！导入只是添加新错题，不会覆盖现有数据。让我更新：
+
+  第 5 部分（更新）：导出/导入设计
+
+  导入流程（更正）
+
+  导入流程：
+  用户点击"选择文件导入"
+         ↓
+  选择 JSON 文件
+         ↓
+  验证文件格式和版本
+         ↓
+  解析并去重
+  ┌─────────────────────────────────────────────────┐
+  │ 导入预览                                        │
+  │ ─────────────────────────────────────────────── │
+  │ 文件分析：                                      │
+  │ • 156 道题目                                    │
+  │ • 156 条错题记录                                │
+  │                                                  │
+  │ 去重后：                                         │
+  │ • 新增题目：120 道                               │
+  │ • 已存在（跳过）：36 道                          │
+  │                                                  │
+  │ • 新增错题记录：120 条                            │
+  │                                                  │
+  │ [ 取消 ]              [ 确认导入 ]              │
+  └─────────────────────────────────────────────────┘
+         ↓
+  导入新数据（根据 content_hash 去重）
+         ↓
+  显示导入成功提示
+
+  去重逻辑
+
+  // 去重基于题目内容哈希
+  pub async fn import_json(
+      file_path: String,
+  ) -> Result<ImportStats, String> {
+      // 1. 解析 JSON 文件
+      let data = parse_json_file(file_path)?;
+
+      // 2. 检查每道题的 content_hash
+      let mut new_questions = Vec::new();
+      let mut skipped_questions = Vec::new();
+
+      for question in data.questions {
+          // 检查是否已存在
+          if question_exists(&question.content_hash).await? {
+              skipped_questions.push(question);
+          } else {
+              new_questions.push(question);
+          }
+      }
+
+      // 3. 只插入新题目
+      for question in new_questions {
+          insert_question(question).await?;
+      }
+
+      // 4. 创建错题记录（关联到已存在的题目或新题目）
+      for mistake in data.mistakes {
+          // 根据 content_hash 找到对应的 question_id
+          let question_id = get_question_by_hash(&mistake.content_hash).await?;
+          create_mistake_record(question_id, mistake).await?;
+      }
+
+      Ok(ImportStats {
+          total_questions: data.questions.len(),
+          new_questions: new_questions.len(),
+          skipped_questions: skipped_questions.len(),
+          new_mistakes: data.mistakes.len(),
+      })
+  }
+
+  更新后的设置页面
+
+  ┌─────────────────────────────────────────────────────────────┐
+  │  ╔═════╗  设置                                               │
+  │  ║  ⚙️  ║                                                   │
+  │  ╚═════╝                                                    │
+  ├─────────────────────────────────────────────────────────────┤
+  │                                                             │
+  │  ══════════════════════════════════════════════════════════ │
+  │  数据管理                                                   │
+  │  ══════════════════════════════════════════════════════════ │
+  │                                                             │
+  │  ┌─────────────────────────────────────────────────────┐   │
+  │  │  导出数据                                           │   │
+  │  │  将所有错题导出为 JSON 文件                          │   │
+  │  │  ┌───────────────────────────────────────────────┐ │   │
+  │  │  │  [ 导出 JSON ]                                │ │   │
+  │  │  └───────────────────────────────────────────────┘ │   │
+  │  └─────────────────────────────────────────────────────┘   │
+  │                                                             │
+  │  ┌─────────────────────────────────────────────────────┐   │
+  │  │  导入数据                                           │   │
+  │  │  从 JSON 文件导入错题（自动去重）                    │   │
+  │  │  ┌───────────────────────────────────────────────┐ │   │
+  │  │  │  [ 选择文件导入 ]                              │ │   │
+  │  │  └───────────────────────────────────────────────┘ │   │
+  │  └─────────────────────────────────────────────────────┘   │
+  │                                                             │
+  │  ┌─────────────────────────────────────────────────────┐   │
+  │  │  数据备份                                           │   │
+  │  │  备份 SQLite 数据库文件                             │   │
+  │  │  ┌───────────────────────────────────────────────┐ │   │
+  │  │  │  [ 备份数据库 ]                                │ │   │
+  │  │  └───────────────────────────────────────────────┘ │   │
+  │  └─────────────────────────────────────────────────────┘   │
+  │                                                             │
+  └─────────────────────────────────────────────────────────────┘
+
+  Rust API 设计（更新）
+
+  #[tauri::command]
+  async fn export_json() -> Result<String, String>  // 返回文件路径
+
+  #[tauri::command]
+  async fn import_json(file_path: String) -> Result<ImportStats, String>  // 
+  自动去重
+
+  #[tauri::command]
+  async fn validate_json(file_path: String) -> Result<ValidationResult, String>
+
+  #[tauri::command]
+  async fn backup_database() -> Result<String, String>  // 返回备份文件路径
+
+  pub struct ImportStats {
+      pub total_questions: usize,      // 文件中的题目总数
+      pub new_questions: usize,        // 新增题目数
+      pub skipped_questions: usize,    // 跳过的重复题目数
+      pub new_mistakes: usize,         // 新增错题记录数
+  }
+
+  这样对吗？ 确认后继续下一部分。
+
+❯ 也支持如 @temp.md 格式的文件导入错题 
+  ⎿  Read temp.md (78 lines)
+
+● 明白了！temp.md 包含多道错题，可以批量导入。让我更新导入设计：
+
+  第 5 部分（再次更新）：导出/导入设计
+
+  支持的导入格式
+
+  ┌─────────────────────────────────────────────────────────────┐
+  │                      导入方式                               │
+  ├─────────────────────────────────────────────────────────────┤
+  │                                                             │
+  │  ┌─────────────────────────────────────────────────────┐   │
+  │  │  方式一：JSON 文件导入                               │   │
+  │  │  导出后的 JSON 文件，包含完整数据结构                │   │
+  │  │  ┌───────────────────────────────────────────────┐ │   │
+  │  │  │  [ 选择 JSON 文件 ]                            │ │   │
+  │  │  └───────────────────────────────────────────────┘ │   │
+  │  └─────────────────────────────────────────────────────┘   │
+  │                                                             │
+  │  ┌─────────────────────────────────────────────────────┐   │
+  │  │  方式二：文本文件批量导入                            │   │
+  │  │  粘贴格式的 .txt/.md 文件，自动解析多道错题          │   │
+  │  │  ┌───────────────────────────────────────────────┐ │   │
+  │  │  │  [ 选择文本文件 ]                              │ │   │
+  │  │  └───────────────────────────────────────────────┘ │   │
+  │  └─────────────────────────────────────────────────────┘   │
+  │                                                             │
+  │  ┌─────────────────────────────────────────────────────┐   │
+  │  │  方式三：直接粘贴导入                                │   │
+  │  │  复制错题内容直接粘贴到文本框                        │   │
+  │  │  ┌───────────────────────────────────────────────┐ │   │
+  │  │  │  [ 粘贴导入 ]                                  │ │   │
+  │  │  └───────────────────────────────────────────────┘ │   │
+  │  └─────────────────────────────────────────────────────┘   │
+  │                                                             │
+  └─────────────────────────────────────────────────────────────┘
+
+  文本格式解析规则
+
+  文本格式示例（temp.md）：
+  ─────────────────────────────────────────────────────────────
+  常识判断
+
+  下列选项中，最直接体现了生命新陈代谢的是：
+
+  **A**长江后浪推前浪，一浪高过一浪
+
+  **B**今春，香肌消几分，履带宽三寸
+
+  **C**江畔何人初见月，江月何年初照人
+
+  **D**庭中地白树栖鸦，冷露无声湿桂花
+
+  我的答案：D 正确答案：B
+
+  答题用时：**17秒**
+
+  全站正确率：**54%**
+
+  解析
+
+  【思路】
+  A项："长江后浪推前浪..."
+  B项："今春，香肌消几分..."
+  因此，答案为B。
+
+  常识判断
+
+  人们经常利用植物去判断生长地的环境...
+  ─────────────────────────────────────────────────────────────
+
+  解析逻辑
+
+  pub struct ParsedMistake {
+      pub subject_name: String,        // 二级分类（如"常识判断"）
+      pub content: String,              // 题目内容
+      pub options: [String; 4],         // A/B/C/D 选项
+      pub my_answer: String,            // 我的答案
+      pub correct_answer: String,       // 正确答案
+      pub time_spent: Option<u32>,      // 答题用时（秒）
+      pub correct_rate: Option<f32>,    // 全站正确率
+      pub analysis: String,             // 解析
+  }
+
+  pub fn parse_text_file(text: &str) -> Result<Vec<ParsedMistake>, ParseError> {
+      // 1. 按空行分割成多道题
+      // 2. 每道题的解析规则：
+      //    - 第一行：二级分类（匹配预定义的分类列表）
+      //    - 第二行：题目内容
+      //    - 选项行：**A**xxx **B**xxx **C**xxx **D**xxx
+      //    - 答案行：提取"我的答案"和"正确答案"
+      //    - 用时行：提取数字
+      //    - 正确率行：提取百分比
+      //    - 解析：从"解析"后到下一道题或文件末尾
+  }
+
+  批量导入流程
+
+  文本文件批量导入流程：
+  用户选择 .txt/.md 文件
+         ↓
+  解析文件内容
+         ↓
+  显示导入预览
+  ┌─────────────────────────────────────────────────┐
+  │ 批量导入预览                                    │
+  │ ─────────────────────────────────────────────── │
+  │ 文件解析成功：                                  │
+  │ • 共 2 道题                                     │
+  │                                                  │
+  │ 去重后：                                         │
+  │ • 新增题目：2 道                                 │
+  │ • 已存在（跳过）：0 道                           │
+  │                                                  │
+  │ ┌─────────────────────────────────────────────┐│
+  │ │ 预览第一题：                                 ││
+  │ │ 分类：常识判断                               ││
+  │ │ 题目：下列选项中，最直接体现了...           ││
+  │ │ 正确答案：B                                  ││
+  │ └─────────────────────────────────────────────┘│
+  │                                                  │
+  │ ┌─────────────────────────────────────────────┐│
+  │ │ 预览第二题：                                 ││
+  │ │ 分类：常识判断                               ││
+  │ │ 题目：人们经常利用植物去判断...             ││
+  │ │ 正确答案：A                                  ││
+  │ └─────────────────────────────────────────────┘│
+  │                                                  │
+  │ [ 取消 ]              [ 确认导入 ]              │
+  └─────────────────────────────────────────────────┘
+         ↓
+  确认后导入
+         ↓
+  显示导入成功
+
+  二级分类映射
+
+  // 文件中的二级分类名称映射到数据库
+  const KNOWLEDGE_POINTS_MAP: &[(&str, &str, &str)] = &[
+      // 政治理论
+      ("马思", "政治理论", "马思"),
+      ("毛思", "政治理论", "毛思"),
+      ("中特", "政治理论", "中特"),
+      ("时政", "政治理论", "时政"),
+      ("党史", "政治理论", "党史"),
+
+      // 常识判断
+      ("法律", "常识判断", "法律"),
+      ("历史", "常识判断", "历史"),
+      ("地理", "常识判断", "地理"),
+      ("经济", "常识判断", "经济"),
+      ("人文", "常识判断", "人文"),
+      ("科技", "常识判断", "科技"),
+
+      // 言语理解
+      ("逻辑填空", "言语理解", "逻辑填空"),
+      ("片段阅读", "言语理解", "片段阅读"),
+      ("语句表达", "言语理解", "语句表达"),
+
+      // 数量关系
+      ("简单计算", "数量关系", "简单计算"),
+      ("行程问题", "数量关系", "行程问题"),
+      ("工程问题", "数量关系", "工程问题"),
+      ("概率问题", "数量关系", "概率问题"),
+      ("几何问题", "数量关系", "几何问题"),
+      ("经济利润", "数量关系", "经济利润"),
+      ("排列组合", "数量关系", "排列组合"),
+
+      // 判断推理
+      ("图形推理", "判断推理", "图形推理"),
+      ("定义判断", "判断推理", "定义判断"),
+      ("类比推理", "判断推理", "类比推理"),
+      ("逻辑判断", "判断推理", "逻辑判断"),
+  ];
+
+  pub fn map_knowledge_point(name: &str) -> Option<(String, String)> {
+      // 返回 (一级分类, 二级分类)
+  }
+
+  直接粘贴导入
+
+  直接粘贴导入流程：
+  用户点击"粘贴导入"
+         ↓
+  弹出对话框
+  ┌─────────────────────────────────────────────────┐
+  │ 粘贴错题                                        │
+  │ ─────────────────────────────────────────────── │
+  │ ┌─────────────────────────────────────────────┐│
+  │ │ (支持粘贴多道题，格式与文件导入相同)         ││
+  │ │                                             ││
+  │ │                                             ││
+  │ └─────────────────────────────────────────────┘│
+  │                                                  │
+  │ [ 取消 ]              [ 解析并预览 ]            │
+  └─────────────────────────────────────────────────┘
+         ↓
+  解析并预览（与文件导入相同）
+
+  更新后的设置页面
+
+  ┌─────────────────────────────────────────────────────────────┐
+  │  ╔═════╗  设置                                               │
+  │  ║  ⚙️  ║                                                   │
+  │  ╚═════╝                                                    │
+  ├─────────────────────────────────────────────────────────────┤
+  │                                                             │
+  │  ══════════════════════════════════════════════════════════ │
+  │  数据管理                                                   │
+  │  ══════════════════════════════════════════════════════════ │
+  │                                                             │
+  │  ┌─────────────────────────────────────────────────────┐   │
+  │  │  导入错题                                           │   │
+  │  │  ┌───────────────────────────────────────────────┐ │   │
+  │  │  │  [ 选择文件导入 ]  [ 粘贴导入 ]               │ │   │
+  │  │  └───────────────────────────────────────────────┘ │   │
+  │  │  支持 JSON 和 文本格式，自动去重                   │   │
+  │  └─────────────────────────────────────────────────────┘   │
+  │                                                             │
+  │  ┌─────────────────────────────────────────────────────┐   │
+  │  │  导出数据                                           │   │
+  │  │  ┌───────────────────────────────────────────────┐ │   │
+  │  │  │  [ 导出 JSON ]                                │ │   │
+  │  │  └───────────────────────────────────────────────┘ │   │
+  │  └─────────────────────────────────────────────────────┘   │
+  │                                                             │
+  │  ┌─────────────────────────────────────────────────────┐   │
+  │  │  数据备份                                           │   │
+  │  │  ┌───────────────────────────────────────────────┐ │   │
+  │  │  │  [ 备份数据库 ]                                │ │   │
+  │  │  └───────────────────────────────────────────────┘ │   │
+  │  └─────────────────────────────────────────────────────┘   │
+  │                                                             │
+  └─────────────────────────────────────────────────────────────┘
+
+  Rust API 设计（最终）
+
+  #[tauri::command]
+  async fn export_json() -> Result<String, String>
+
+  #[tauri::command]
+  async fn import_json(file_path: String) -> Result<ImportStats, String>
+
+  #[tauri::command]
+  async fn import_text_file(file_path: String) -> Result<ImportStats, String>
+
+  #[tauri::command]
+  async fn import_text(text: String) -> Result<ImportStats, String>
+
+  #[tauri::command]
+  async fn backup_database() -> Result<String, String>
+
+  pub struct ImportStats {
+      pub total_questions: usize,
+      pub new_questions: usize,
+      pub skipped_questions: usize,
+      pub new_mistakes: usize,
+  }
+
+  这个更新后的导入设计符合预期吗？
+
+✻ Churned for 32s
+
+❯ 符合 
+
+● 设计方案总结
+
+  所有章节已完成！让我总结一下完整的设计：
+
+  ---
+  完整技术方案
+
+  技术栈
+
+  ┌──────────┬─────────────────────────────────────┐
+  │   层级   │                技术                 │
+  ├──────────┼─────────────────────────────────────┤
+  │ 桌面框架 │ Tauri 2.x                           │
+  ├──────────┼─────────────────────────────────────┤
+  │ 前端     │ Vue 3 + Vite + Element Plus + Pinia │
+  ├──────────┼─────────────────────────────────────┤
+  │ 后端     │ Rust                                │
+  ├──────────┼─────────────────────────────────────┤
+  │ 数据库   │ SQLite                              │
+  ├──────────┼─────────────────────────────────────┤
+  │ 图表     │ ECharts                             │
+  └──────────┴─────────────────────────────────────┘
+
+  项目结构
+
+  Mistakery-Demo/
+  ├── src-tauri/                 # Rust 后端
+  │   ├── src/
+  │   │   ├── commands/          # Tauri 命令
+  │   │   ├── models/            # 数据模型
+  │   │   ├── database/          # SQLite 操作
+  │   │   └── utils/             # 解析器
+  │   └── Cargo.toml
+  │
+  ├── src/                       # Vue 3 前端
+  │   ├── views/                 # 7个页面
+  │   ├── components/            # 组件
+  │   ├── stores/                # Pinia 状态
+  │   ├── api/                   # Tauri API 封装
+  │   └── types/                 # TypeScript 类型
+  │
+  └── docs/plans/                # 设计文档
+
+  核心功能
+
+  ┌──────────┬────────────────────────────────────────────────┐
+  │   功能   │                      描述                      │
+  ├──────────┼────────────────────────────────────────────────┤
+  │ 错题录入 │ 选择分类 → 粘贴内容 → 自动解析 → 保存          │
+  ├──────────┼────────────────────────────────────────────────┤
+  │ 错题列表 │ 按科目/收藏/掌握程度筛选，搜索，编辑，删除     │
+  ├──────────┼────────────────────────────────────────────────┤
+  │ 智能组卷 │ 按科目/掌握程度筛选，随机选取题目              │
+  ├──────────┼────────────────────────────────────────────────┤
+  │ 练习功能 │ 计时答题，提交批阅，查看解析，仅看错题         │
+  ├──────────┼────────────────────────────────────────────────┤
+  │ 统计分析 │ 基础统计，正确率趋势，知识点薄弱分析，学习时长 │
+  ├──────────┼────────────────────────────────────────────────┤
+  │ 数据管理 │ 导出 JSON，导入 JSON/文本，数据库备份          │
+  └──────────┴────────────────────────────────────────────────┘
+
+  数据库表
+
+  ┌──────────────────┬────────────────┐
+  │       表名       │      说明      │
+  ├──────────────────┼────────────────┤
+  │ subjects         │ 5个一级分类    │
+  ├──────────────────┼────────────────┤
+  │ questions        │ 题目库（去重） │
+  ├──────────────────┼────────────────┤
+  │ mistakes         │ 错题记录       │
+  ├──────────────────┼────────────────┤
+  │ exams            │ 试卷           │
+  ├──────────────────┼────────────────┤
+  │ practice_records │ 练习记录       │
+  ├──────────────────┼────────────────┤
+  │ practice_answers │ 答题记录       │
+  ├──────────────────┼────────────────┤
+  │ study_logs       │ 学习日志       │
+  └──────────────────┴────────────────┘
+
+  二级分类
+
+  政治理论：马思、毛思、中特、时政、党史
+  常识判断：法律、历史、地理、经济、人文、科技
+  言语理解：逻辑填空、片段阅读、语句表达
+  数量关系：简单计算、行程问题、工程问题、概率问题、几何问题、经济利润、排列组合
+  判断推理：图形推理、定义判断、类比推理、逻辑判断
+
+  ---
+  设计方案确认
+
+  以上是 Mistakery-Demo 本地错题学习程序的完整设计方案。
+
+  这个方案符合你的预期吗？ 如果确认，我将编写设计文档并调用 writing-plans skill
+  创建实现计划。
+
+❯ 确认 
+
+● Bash(mkdir -p "F:\Programme\Mistakery-Demo\docs\plans")
+  ⎿  Done
+
+● Write(docs\plans\2026-02-22-mistakery-demo-design.md)
+  ⎿  Wrote 497 lines to docs\plans\2026-02-22-mistakery-demo-design.md
+     # Mistakery-Demo 设计文档
+
+     **日期**: 2026-02-22
+     **项目**: 本地错题学习程序
+     **版本**: 1.0
+
+     ---
+
+     ## 1. 项目概述
+
+     … +487 lines (ctrl+o to expand)
+
+● Bash(cd "F:\Programme\Mistakery-Demo" && git init && git add . && git commit
+      -m "docs: 添加 Mistakery-Demo 设计文档…)
+  ⎿  Initialized empty Git repository in F:/Programme/Mistakery-Demo/.git/
+     warning: in the working copy of 'docs/plans/2026-02-22-mistakery-demo-
+     design.md', LF will be replaced by CRLF the next time Git touches it
+     … +6 lines (ctrl+o to expand)
+
+● Skill(superpowers:writing-plans)
+  ⎿  Successfully loaded skill
+
+● 我正在使用 writing-plans skill 来创建实现计划。
+
+  根据之前确认的设计方案，我将创建详细的实现计划。
+
+● Write(docs\plans\2026-02-22-mistakery-demo-implementation.md)
+  ⎿  Wrote 3679 lines to
+     docs\plans\2026-02-22-mistakery-demo-implementation.md
+     # Mistakery-Demo Implementation Plan
+
+     > **For Claude:** REQUIRED SUB-SKILL: Use superpowers:executing-plans
+     to implement this plan task-by-task.
+
+     **Goal:** Build a local desktop mistake learning application with
+     Tauri + Vue 3 + SQLite
+
+     **Architecture:** Tauri desktop app with Rust backend (SQLite
+     database) and Vue 3 frontend (Element Plus UI). Frontend communicates
+     with backend via Tauri IPC commands.
+
+     **Tech Stack:** Tauri 2.x, Vue 3, Vite, Element Plus, Pinia, Rust,
+     SQLite, ECharts
+
+     … +3669 lines (ctrl+o to expand)
+
+● Bash(cd "F:\Programme\Mistakery-Demo" && git add docs/plans/ && git commit -m
+      "docs: 添加 Mistakery-Demo 实现计划…)
+  ⎿  warning: in the working copy of 'docs/plans/2026-02-22-mistakery-demo-
+     implementation.md', LF will be replaced by CRLF the next time Git touc
+     hes it
+     … +4 lines (ctrl+o to expand)
+
+● 实现计划完成！
+
+  计划已保存到 docs/plans/2026-02-22-mistakery-demo-implementation.md
+
+  计划概览
+
+  16 个任务，分 7 个阶段：
+
+  1. Phase 1: Project Setup (Tasks 1-3)
+    - 初始化 Tauri 项目
+    - 设置 Vue Router
+    - 配置 Pinia stores
+  2. Phase 2: Database Layer (Tasks 4-5)
+    - 创建数据库 schema
+    - 实现题目解析器
+  3. Phase 3: Mistake Entry (Tasks 6-7)
+    - 构建录入 UI
+    - 实现保存后端
+  4. Phase 4: Mistake List (Tasks 8-9)
+    - 构建列表 UI
+    - 实现筛选后端
+  5. Phase 5: Practice (Tasks 10-12)
+    - 组卷设置
+    - 练习 UI（带计时）
+  6. Phase 6: Statistics (Task 13)
+    - 统计图表
+  7. Phase 7: Settings (Tasks 14-15)
+    - 导入/导出功能
+
+  ---
+  执行方式选择
+
+  方式一：子代理驱动（当前会话）
+  - 我为每个任务分派新的子代理
+  - 任务之间进行代码审查
+  - 快速迭代
+
+  方式二：独立会话（并行）
+  - 在新会话中打开
+  - 使用 executing-plans skill
+  - 批量执行，带检查点
+
+  你选择哪种方式？
+
+✻ Churned for 6m 16s
+
+❯ 方式二 
+
+● 好的！请在新的 Claude Code 会话中执行实现计划。
+
+  ---
+  执行步骤
+
+  1. 打开新会话
+
+  在新的终端或 Claude Code 窗口中打开项目目录：
+
+  cd F:\Programme\Mistakery-Demo
+
+  2. 启动执行
+
+  在新会话中，使用以下命令启动执行：
+
+  /superpowers:executing-plans
+
+  或直接告诉 Claude：
+
+  请使用 superpowers:executing-plans skill 执行 
+  docs/plans/2026-02-22-mistakery-demo-implementation.md 中的实现计划
+
+  ---
+  执行说明
+
+  - 新会话将逐任务执行实现计划
+  - 每个任务包含：编写测试 → 实现 → 运行测试 → 提交
+  - 执行过程中会有检查点，你可以暂停和继续
+  - 所有代码都在实现计划中，无需额外编写
+
+  ---
+  实现计划位置
+
+  F:\Programme\Mistakery-Demo\docs\plans\2026-02-22-mistakery-demo-implementatio
+  n.md
+
+  祝执行顺利！
