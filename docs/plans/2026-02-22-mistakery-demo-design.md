@@ -34,13 +34,13 @@ Mistakery-Demo 是一个**完全本地单机运行**的错题学习桌面应用�
 
 ### 2.1 技术栈
 
-| 层级 | 技术 |
-|------|------|
-| 桌面框架 | Tauri 2.x |
-| 前端 | Vue 3 + Vite + Element Plus + Pinia |
-| 后端 | Rust |
-| 数据库 | SQLite |
-| 图表 | ECharts |
+| 层级     | 技术                                |
+| -------- | ----------------------------------- |
+| 桌面框架 | Tauri 2.x                           |
+| 前端     | Vue 3 + Vite + Element Plus + Pinia |
+| 后端     | Rust                                |
+| 数据库   | SQLite                              |
+| 图表     | ECharts                             |
 
 ### 2.2 架构图
 
@@ -268,6 +268,7 @@ CREATE INDEX idx_practice_records_date ON practice_records(started_at);
 **流程**: 选择分类 → 粘贴错题 → 自动解析 → 预览确认 → 保存
 
 **解析规则**:
+
 - 第一行：二级分类
 - 第二行：题目内容
 - 选项：`**A**xxx **B**xxx **C**xxx **D**xxx`
@@ -279,6 +280,7 @@ CREATE INDEX idx_practice_records_date ON practice_records(started_at);
 ### 4.2 错题列表
 
 **功能**:
+
 - 按科目、收藏、掌握程度筛选
 - 搜索题目内容
 - 查看详情、编辑、删除
@@ -287,6 +289,7 @@ CREATE INDEX idx_practice_records_date ON practice_records(started_at);
 ### 4.3 智能组卷
 
 **筛选条件**:
+
 - 科目（多选）
 - 掌握程度（未知/熟悉/掌握）
 - 题目数量（10/20/50题）
@@ -296,12 +299,14 @@ CREATE INDEX idx_practice_records_date ON practice_records(started_at);
 ### 4.4 练习功能
 
 **答题中**:
+
 - 显示当前题号/总题数
 - 实时计时器
 - 上一题/下一题导航
 - 提交试卷按钮（右上角）
 
 **批阅结果**:
+
 - 总用时、正确率统计
 - 每题显示我的答案 vs 正确答案
 - 每题下方显示解析
@@ -310,6 +315,7 @@ CREATE INDEX idx_practice_records_date ON practice_records(started_at);
 ### 4.5 统计分析
 
 **统计项**:
+
 - 错题总数、已掌握数量、平均正确率
 - 正确率趋势（近7天折线图）
 - 知识点薄弱分析（柱状图）
@@ -319,14 +325,17 @@ CREATE INDEX idx_practice_records_date ON practice_records(started_at);
 ### 4.6 数据管理
 
 **导出**:
+
 - 导出所有错题为 JSON 文件
 
 **导入**:
+
 - JSON 文件导入（自动去重）
 - 文本文件批量导入（支持粘贴格式）
 - 直接粘贴导入
 
 **备份**:
+
 - 备份 SQLite 数据库文件
 
 ---
@@ -429,16 +438,16 @@ async fn backup_database() -> Result<String, String>
 
 ### 6.2 页面列表
 
-| 路由 | 页面 | 功能 |
-|------|------|------|
-| `/` | 首页 | 概览统计 |
-| `/entry` | 错题录入 | 粘贴录入 |
-| `/mistakes` | 错题列表 | 查看、编辑错题 |
-| `/practice/setup` | 智能组卷 | 筛选题目 |
-| `/practice/:id` | 开始练习 | 答题界面 |
-| `/practice/result/:id` | 练习结果 | 批阅结果 |
-| `/statistics` | 统计分析 | 图表统计 |
-| `/settings` | 设置 | 导入导出 |
+| 路由                     | 页面     | 功能           |
+| ------------------------ | -------- | -------------- |
+| `/`                    | 首页     | 概览统计       |
+| `/entry`               | 错题录入 | 粘贴录入       |
+| `/mistakes`            | 错题列表 | 查看、编辑错题 |
+| `/practice/setup`      | 智能组卷 | 筛选题目       |
+| `/practice/:id`        | 开始练习 | 答题界面       |
+| `/practice/result/:id` | 练习结果 | 批阅结果       |
+| `/statistics`          | 统计分析 | 图表统计       |
+| `/settings`            | 设置     | 导入导出       |
 
 ### 6.3 设计风格
 
@@ -459,6 +468,7 @@ async fn backup_database() -> Result<String, String>
 ### 8.1 导入格式示例
 
 **文本格式**:
+
 ```
 常识判断
 
