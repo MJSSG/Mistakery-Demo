@@ -1,4 +1,4 @@
-import { invoke } from '@tauri-apps/api/core'
+import { invoke } from '@tauri-apps/cli'
 
 export async function initDatabase(): Promise<void> {
   return invoke('init_database')
@@ -96,6 +96,17 @@ export async function submitPractice(data: {
   time_spent: number
 }): Promise<number> {
   return invoke('submit_practice', { data })
+}
+
+export async function getPracticeResult(recordId: number): Promise<{
+  total_count: number
+  correct_count: number
+  wrong_count: number
+  correct_rate: number
+  time_spent: number
+  questions: any[]
+}> {
+  return invoke('get_practice_result', { recordId })
 }
 
 export async function getStatsOverview(): Promise<{

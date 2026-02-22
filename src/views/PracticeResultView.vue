@@ -51,11 +51,11 @@
         v-for="(item, index) in filteredQuestions"
         :key="item.mistake_id"
         class="question-card"
-        :class="{ wrong: item.isWrong }"
+        :class="{ wrong: item.is_wrong }"
       >
         <div class="question-header">
           <span class="question-number">第{{ index + 1 }}题</span>
-          <el-tag v-if="item.isWrong" type="danger">答错</el-tag>
+          <el-tag v-if="item.is_wrong" type="danger">答错</el-tag>
           <el-tag v-else type="success">正确</el-tag>
         </div>
 
@@ -96,6 +96,7 @@
 import { ref, computed, onMounted } from 'vue'
 import { useRoute } from 'vue-router'
 import { ElMessage } from 'element-plus'
+import { getPracticeResult } from '@/api/tauri'
 
 const route = useRoute()
 const recordId = ref<number>(parseInt(route.params.recordId as string))
@@ -113,7 +114,7 @@ const questions = ref<any[]>([])
 
 const filteredQuestions = computed(() => {
   if (showWrongOnly.value) {
-    return questions.value.filter(q => q.isWrong)
+    return questions.value.filter(q => q.is_wrong)
   }
   return questions.value
 })
@@ -126,42 +127,28 @@ function formatTime(seconds: number) {
 
 async function loadResult() {
   try {
-    // TODO: 调用 get_practice_result API
-    // 暂时使用模拟数据
+    const data = await getPracticeResult(recordId.value)
     result.value = {
-      totalCount: 2,
-      correctCount: 1,
-      wrongCount: 1,
-      correctRate: 50,
-      timeSpent: 125,
+      totalCount: data.total_count,
+      correctCount: data.correct_count,
+      wrongCount: data.wrong_count,
+      correctRate: data.correct_rate,
+      timeSpent: data.time_spent,
     }
-    questions.value = [
-      {
-        mistake_id: 1,
-        content: '下列选项中，最直接体现了生命新陈代谢的是？',
-        options: [
-          '长江后浪推前浪，一浪高过一浪',
-          '今春，香肌消几分，履带宽三寸',
-          '江畔何人初见月，江月何年初照人',
-          '庭中地白树栖鸦，冷露无声湿桂花',
-        ],
-        userAnswer: 'D',
-        correctAnswer: 'B',
-        isWrong: true,
-        analysis: '【思路】\nA项："长江后浪推前浪..."体现的是事物发展的规律性\nB项："今春，香肌消几分..."体现的是生命的新陈代谢\n因此，答案为B。',
-      },
-      {
-        mistake_id: 2,
-        content: '中国传统文化中，"五行"指的是？',
-        options: ['金木水火土', '仁义礼智信', '宫商角徵羽', '东西南北中'],
-        userAnswer: 'A',
-        correctAnswer: 'A',
-        isWrong: false,
-        analysis: '五行是中国古代道教哲学的一种系统观，包含金、木、水、火、土五种物质及其运动变化。',
-      },
-    ]
+    // 转换问题数据格式以匹配前端
+    questions.value = data.questions.map((q: any) => {
+      return {
+        mistake_id: q.mistake_id,
+        content: q.content,
+        options: [q.option_a, q.option_b, q.option_c, q.option_d],
+        correctAnswer: q.correct_answer,
+        userAnswer: q.user_answer || undefined,
+        analysis: q.analysis || '',
+        is_wrong: q.is_wrong,
+      }
+    })
   } catch (error: unknown) {
-    ElMessage.error('加载结果失败')
+    ElMessage.error('加载结果失败：' + (error as string))
   }
 }
 

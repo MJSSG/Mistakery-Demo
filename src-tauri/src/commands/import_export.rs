@@ -12,14 +12,14 @@ pub struct ImportStats {
     pub new_mistakes: usize,
 }
 
-#[derive(Serialize)]
+#[derive(Serialize, Deserialize)]
 pub struct ExportData {
     pub version: String,
     pub exported_at: String,
     pub data: ExportDataContent,
 }
 
-#[derive(Serialize)]
+#[derive(Serialize, Deserialize)]
 pub struct ExportDataContent {
     pub subjects: Vec<serde_json::Value>,
     pub questions: Vec<serde_json::Value>,
@@ -158,7 +158,7 @@ pub fn import_json(db: &Database, content: &str) -> Result<ImportStats, String> 
 }
 
 pub fn import_text(db: &Database, content: &str) -> Result<ImportStats, String> {
-    let parsed = utils::parse_multiple_mistakes(content)?;
+    let parsed = utils::parse_multiple_mistakes(content).map_err(|e| format!("解析错误: {}", e.message))?;
 
     let mut new_questions = 0;
     let mut skipped_questions = 0;

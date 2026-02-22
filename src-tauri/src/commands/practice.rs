@@ -116,37 +116,144 @@ pub fn get_practice_questions(db: &Database, exam_id: i64) -> Result<PracticeQue
     Ok(PracticeQuestions { questions })
 }
 
+#[derive(Serialize)]
+pub struct PracticeResult {
+    pub total_count: i32,
+    pub correct_count: i32,
+    pub wrong_count: i32,
+    pub correct_rate: f32,
+    pub time_spent: i32,
+    pub questions: Vec<QuestionResult>,
+}
+
+#[derive(Serialize)]
+pub struct QuestionResult {
+    pub mistake_id: i64,
+    pub content: String,
+    pub option_a: String,
+    pub option_b: String,
+    pub option_c: String,
+    pub option_d: String,
+    pub correct_answer: String,
+    pub user_answer: Option<String>,
+    pub is_wrong: bool,
+    pub analysis: String,
+}
+
+pub fn get_practice_result(db: &Database, record_id: i64) -> Result<PracticeResult, String> {
+    let conn = db.conn().lock().unwrap();
+
+    // 获取练习记录
+    let (time_spent, session_id): (i32, i64) = conn.query_row(
+        "SELECT time_spent, session_id FROM practice_records WHERE id = ?",
+        params![record_id],
+        |row| {
+            let ts: i32 = row.get(0)?;
+            let sid: i64 = row.get(1)?;
+            Ok((ts, sid))
+        },
+    ).map_err(|e| e.to_string())?;
+
+    // 获取该会话的所有题目
+    let mut query = String::from(
+        "SELECT
+            m.id as mistake_id,
+            q.content,
+            q.option_a, q.option_b, q.option_c, q.option_d,
+            q.answer as correct_answer,
+            pr.user_answer,
+            pr.is_correct as is_correct,
+            q.analysis
+        FROM practice_records pr
+        JOIN mistakes m ON pr.mistake_id = m.id
+        JOIN questions q ON m.question_id = q.id
+        WHERE pr.session_id = ?
+        ORDER BY pr.id"
+    );
+    let mut stmt = conn.prepare(&query).map_err(|e| e.to_string())?;
+    let mut rows = stmt.query(params![session_id]).map_err(|e| e.to_string())?;
+
+    let mut questions = Vec::new();
+    let mut correct_count = 0;
+
+    while let Some(row) = rows.next().map_err(|e| e.to_string())? {
+        let is_correct: i32 = row.get(7).map_err(|e| e.to_string())?;
+        if is_correct == 1 {
+            correct_count += 1;
+        }
+
+        questions.push(QuestionResult {
+            mistake_id: row.get(0).map_err(|e| e.to_string())?,
+            content: row.get(1).map_err(|e| e.to_string())?,
+            option_a: row.get(2).map_err(|e| e.to_string())?,
+            option_b: row.get(3).map_err(|e| e.to_string())?,
+            option_c: row.get(4).map_err(|e| e.to_string())?,
+            option_d: row.get(5).map_err(|e| e.to_string())?,
+            correct_answer: row.get(6).map_err(|e| e.to_string())?,
+            user_answer: row.get(8).map_err(|e| e.to_string())?,
+            is_wrong: is_correct == 0,
+            analysis: row.get(9).map_err(|e| e.to_string())?,
+        });
+    }
+
+    let total_count = questions.len() as i32;
+    let wrong_count = total_count - correct_count;
+    let correct_rate = if total_count > 0 {
+        (correct_count as f32 / total_count as f32) * 100.0
+    } else {
+        0.0
+    };
+
+    Ok(PracticeResult {
+        total_count,
+        correct_count,
+        wrong_count,
+        correct_rate,
+        time_spent,
+        questions,
+    })
+}
+
 pub fn submit_practice(db: &Database, data: serde_json::Value) -> Result<i64, String> {
     let conn = db.conn().lock().unwrap();
+
+    let exam_id = data.get("exam_id").and_then(|v| v.as_i64()).unwrap_or(0);
+    let time_spent = data.get("time_spent").and_then(|v| v.as_i64()).unwrap_or(0);
+    let answers = data.get("answers").and_then(|v| v.as_object()).ok_or(&serde_json::Map::new());
 
     // 创建练习记录
     let record_id = conn.execute(
         "INSERT INTO practice_records (session_id, time_spent, created_at) VALUES (?1, ?2, datetime('now'))",
-        params![data.get("exam_id").and_then(|v| v.as_i64()).unwrap_or(0),
-               data.get("time_spent").and_then(|v| v.as_i64()).unwrap_or(0)],
+        params![exam_id, time_spent],
     ).map_err(|e| e.to_string())?;
 
-    // 更新掌握程度（简化实现）
-    if let Some(answers) = data.get("answers").and_then(|v| v.as_object()) {
-        for (mistake_id_str, user_answer) in answers {
-            if let (Ok(mistake_id), Some(user_answer)) = (
-                mistake_id_str.parse::<i64>(),
-                user_answer.as_str()
-            ) {
-                // 获取正确答案
-                let correct_answer: String = conn.query_row(
-                    "SELECT q.answer FROM mistakes m JOIN questions q ON m.question_id = q.id WHERE m.id = ?",
-                    params![mistake_id],
-                    |row| row.get(0),
-                ).unwrap_or_default();
+    // 保存答题记录并更新掌握程度
+    for (mistake_id_str, user_answer) in answers.iter() {
+        if let (Ok(mistake_id), Some(user_answer)) = (
+            mistake_id_str.parse::<i64>(),
+            user_answer.as_str()
+        ) {
+            // 获取正确答案
+            let correct_answer: String = conn.query_row(
+                "SELECT q.answer FROM mistakes m JOIN questions q ON m.question_id = q.id WHERE m.id = ?",
+                params![mistake_id],
+                |row| row.get(0),
+            ).unwrap_or_default();
 
-                // 更新掌握程度
-                let new_level = if user_answer == correct_answer { 2 } else { 0 };
-                conn.execute(
-                    "UPDATE mistakes SET mastery_level = ?1, review_count = review_count + 1 WHERE id = ?2",
-                    params![new_level, mistake_id],
-                ).map_err(|e| e.to_string())?;
-            }
+            let is_correct = if user_answer == correct_answer { 1 } else { 0 };
+
+            // 保存答题记录
+            conn.execute(
+                "INSERT INTO practice_records (session_id, mistake_id, user_answer, is_correct, created_at) VALUES (?1, ?2, ?3, ?4, datetime('now'))",
+                params![exam_id, mistake_id, user_answer, is_correct],
+            ).map_err(|e| e.to_string())?;
+
+            // 更新掌握程度
+            let new_level = if is_correct == 1 { 2 } else { 0 };
+            conn.execute(
+                "UPDATE mistakes SET mastery_level = ?1, review_count = review_count + 1 WHERE id = ?2",
+                params![new_level, mistake_id],
+            ).map_err(|e| e.to_string())?;
         }
     }
 

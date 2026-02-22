@@ -143,6 +143,14 @@ async fn get_practice_questions(exam_id: i64) -> Result<commands::practice::Prac
 }
 
 #[tauri::command]
+async fn get_practice_result(record_id: i64) -> Result<commands::practice::PracticeResult, String> {
+    let db_guard = DB.lock().unwrap();
+    let db = db_guard.as_ref().ok_or_else(|| "Database not initialized".to_string())?;
+
+    commands::practice::get_practice_result(db, record_id)
+}
+
+#[tauri::command]
 async fn submit_practice(data: serde_json::Value) -> Result<i64, String> {
     let db_guard = DB.lock().unwrap();
     let db = db_guard.as_ref().ok_or_else(|| "Database not initialized".to_string())?;
@@ -193,6 +201,7 @@ fn main() {
             get_available_count,
             create_exam,
             get_practice_questions,
+            get_practice_result,
             submit_practice,
             get_stats_overview,
             get_correct_rate_trend,

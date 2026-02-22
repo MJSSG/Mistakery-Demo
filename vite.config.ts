@@ -18,11 +18,16 @@ export default defineConfig({
     }
   },
   build: {
-    target: process.env.TAURI_PLATFORM == 'windows' ? 'chrome105' : 'safari13',
+    target: process.env.TAURI_PLATFORM === 'windows' ? 'chrome105' : 'safari13',
     minify: !process.env.TAURI_DEBUG ? 'esbuild' : false,
     sourcemap: !!process.env.TAURI_DEBUG,
     rollupOptions: {
-      external: ['@tauri-apps/api/core', '@tauri-apps/api']
-    }
+      external: ['@tauri-apps/cli']
+    },
+    assetsInlineLimit: 4096
+  },
+  assetsInclude: ['**/*.node'],
+  optimizeDeps: {
+    include: ['**/*.node']
   }
 })

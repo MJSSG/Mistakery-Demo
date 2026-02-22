@@ -44,10 +44,30 @@ CREATE TABLE IF NOT EXISTS mistakes (
     FOREIGN KEY (subject_id) REFERENCES subjects(id)
 );
 
+-- 练习会话表
+CREATE TABLE IF NOT EXISTS practice_sessions (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    created_at TEXT DEFAULT (datetime('now'))
+);
+
+-- 练习记录表
+CREATE TABLE IF NOT EXISTS practice_records (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    session_id INTEGER NOT NULL,
+    mistake_id INTEGER NOT NULL,
+    user_answer TEXT,
+    is_correct INTEGER DEFAULT 0,
+    time_spent INTEGER DEFAULT 0,
+    created_at TEXT DEFAULT (datetime('now')),
+    FOREIGN KEY (session_id) REFERENCES practice_sessions(id),
+    FOREIGN KEY (mistake_id) REFERENCES mistakes(id)
+);
+
 -- 索引
 CREATE INDEX IF NOT EXISTS idx_mistakes_subject ON mistakes(subject_id);
 CREATE INDEX IF NOT EXISTS idx_mistakes_mastery ON mistakes(mastery_level);
 CREATE INDEX IF NOT EXISTS idx_mistakes_favorite ON mistakes(is_favorite);
+CREATE INDEX IF NOT EXISTS idx_practice_records_session ON practice_records(session_id);
 "#;
 
 pub const INITIAL_SUBJECTS_SQL: &str = r#"
